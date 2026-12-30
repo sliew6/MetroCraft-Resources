@@ -1,0 +1,158 @@
+{
+  "packId": "pack.mayor_essentials",
+  "version": "1.0.0",
+  "title": "Mayor's Desk",
+  "description": "Build clean power, connect your grid, scale up, and pass a profitable tax cut.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "sprites": [
+    {
+      "key": "prop.wind_plaza",
+      "url": "wind-plaza.png",
+      "anchorX": 0.5,
+      "anchorY": 0.7368421,
+      "sha256": "348d9c4b3d4391c3d56c112405de07f3714ba59634c93744f1e3cea1ef3171e7"
+    },
+    {
+      "key": "prop.grand_fountain",
+      "url": "grand-fountain.png",
+      "anchorX": 0.5,
+      "anchorY": 0.625,
+      "sha256": "83ccb8291f55c5a6d5035ae0245a5545163ca0adfff7a90ec5734d904ef481f5"
+    }
+  ],
+  "questPacks": [
+    {
+      "id": "pack.mayor_essentials",
+      "title": "Mayor's Desk",
+      "description": "Build clean power, connect your grid, scale up, and pass a profitable tax cut.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 2,
+      "packReward": {
+        "unlocksEntitlement": "prop.grand_fountain",
+        "unlockLabel": "Grand Fountain"
+      },
+      "quests": [
+        {
+          "id": "core.clean_breeze",
+          "packId": "pack.mayor_essentials",
+          "title": "Clean Breeze",
+          "description": "Build 2 Wind Turbines for clean local power.",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 6,
+              "target": 2
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 500,
+            "unlocksEntitlement": "prop.wind_plaza",
+            "unlockLabel": "Wind Plaza"
+          }
+        },
+        {
+          "id": "core.power_link",
+          "packId": "pack.mayor_essentials",
+          "title": "Power Link",
+          "description": "Place 3 Power Line tiles to connect power across gaps.",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "prerequisiteIds": [
+            "core.clean_breeze"
+          ],
+          "conditions": [
+            {
+              "type": "min_power_lines",
+              "target": 3
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          }
+        },
+        {
+          "id": "core.lights_on",
+          "packId": "pack.mayor_essentials",
+          "title": "Lights On",
+          "description": "Power 15 zoned tiles with no brownout.",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "prerequisiteIds": [
+            "core.power_link"
+          ],
+          "conditions": [
+            {
+              "type": "min_powered_zones",
+              "target": 15,
+              "requireNoBrownout": true
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 600
+          }
+        },
+        {
+          "id": "core.heavy_power",
+          "packId": "pack.mayor_essentials",
+          "title": "Major Generation",
+          "description": "Build a Coal Power Plant to supply larger districts.",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "prerequisiteIds": [
+            "core.lights_on"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 5,
+              "target": 1
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          }
+        },
+        {
+          "id": "core.tax_cut_boom",
+          "packId": "pack.mayor_essentials",
+          "title": "Tax Cut Boom",
+          "description": "Lower all R/C/I taxes to <= 7% in Budget and stay cashflow positive for 2 full consecutive months.",
+          "requiredFlags": [
+            "economyBudget"
+          ],
+          "prerequisiteIds": [
+            "core.heavy_power"
+          ],
+          "conditions": [
+            {
+              "type": "max_tax_rate",
+              "maxPct": 7
+            },
+            {
+              "type": "low_tax_positive_months",
+              "maxPct": 7,
+              "target": 2
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 750
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "wOywHL+pg9FzmMHkPqdegqFu0EfBc/oY26Vzc+Jx6/oWNeRooAl3MoqRUN5f19vFNKTGacQfEyiW6t803cEtCQ=="
+}

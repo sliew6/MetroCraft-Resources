@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "packs": [
+    {
+      "packId": "pack.starter_core",
+      "title": "First Steps",
+      "description": "8 starter quests guiding roads, power, bridges, and green blocks. Unlocks Flower Meadow & Town Clocktower.",
+      "category": "quests",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "quests/starter-core/manifest.json",
+      "previewUrl": "quests/starter-core/town-clocktower.png"
+    },
+    {
+      "packId": "pack.mayor_essentials",
+      "title": "Mayor's Desk",
+      "description": "5-step sequential chain ending with Tax Cut Boom. Unlocks Wind Plaza & Grand Fountain.",
+      "category": "quests",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "quests/mayor-essentials/manifest.json",
+      "previewUrl": "quests/mayor-essentials/grand-fountain.png"
+    },
+    {
+      "packId": "pack.master_foundations",
+      "title": "Skyline Foundations",
+      "description": "6-step Full-mode mastery chain for pressurized water, high land value, and clean L3 towers. Unlocks Solar Power Station & Botanical Dome.",
+      "category": "quests",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "quests/master-foundations/manifest.json",
+      "previewUrl": "quests/master-foundations/botanical-dome.png"
+    },
+    {
+      "packId": "pack.harbor_lighthouse",
+      "title": "Harbor Lighthouse",
+      "description": "Isometric coastal beacon with an animated rotating light beam. Gifted free to all builders!",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 10,
+      "isGift": true,
+      "manifestUrl": "landmarks/harbor-lighthouse/manifest.json",
+      "previewUrl": "landmarks/harbor-lighthouse/harbor-lighthouse.png"
+    }
+  ]
+}

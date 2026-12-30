@@ -1,0 +1,174 @@
+{
+  "packId": "pack.starter_core",
+  "version": "1.0.0",
+  "title": "First Steps",
+  "description": "Build your first neighborhood, green spaces, bridge, and take a ride through town.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "sprites": [
+    {
+      "key": "nature.flower_meadow",
+      "url": "flower-meadow.png",
+      "anchorX": 0.5,
+      "anchorY": 0.5833333,
+      "sha256": "8faccc2f3cbd1912a870b9b123bc12b876fc32927fa56a655d84aba830f27b82"
+    },
+    {
+      "key": "prop.town_clocktower",
+      "url": "town-clocktower.png",
+      "anchorX": 0.5,
+      "anchorY": 0.8148148,
+      "sha256": "725513e54c35b3aad44a537dd36fff712a0478b778ad68663a553a2d48ac22c5"
+    }
+  ],
+  "questPacks": [
+    {
+      "id": "pack.starter_core",
+      "title": "First Steps",
+      "description": "Build your first neighborhood, green spaces, bridge, and take a ride through town.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 1,
+      "packReward": {
+        "unlocksEntitlement": "prop.town_clocktower",
+        "unlockLabel": "Town Clocktower"
+      },
+      "quests": [
+        {
+          "id": "core.first_street",
+          "packId": "pack.starter_core",
+          "title": "First Street",
+          "description": "Lay down 10 road tiles to start your street grid.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 1,
+              "target": 10
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "core.welcome_home",
+          "packId": "pack.starter_core",
+          "title": "Welcome Home",
+          "description": "Zone 12 Residential tiles for your first neighbors.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 2,
+              "target": 12
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "core.open_business",
+          "packId": "pack.starter_core",
+          "title": "Open for Business",
+          "description": "Zone 6 Commercial and 6 Industrial tiles.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 3,
+              "target": 6
+            },
+            {
+              "type": "min_tile_count",
+              "surface": 4,
+              "target": 6
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "core.first_growth",
+          "packId": "pack.starter_core",
+          "title": "First Growth",
+          "description": "Grow your town to 25 residents.",
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 25
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "core.green_block",
+          "packId": "pack.starter_core",
+          "title": "Green Block",
+          "description": "Place 4 Tree Groves, Pocket Parks, or a Pond Garden.",
+          "conditions": [
+            {
+              "type": "min_nature_tiles",
+              "target": 4
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "unlocksEntitlement": "nature.flower_meadow",
+            "unlockLabel": "Flower Meadow"
+          }
+        },
+        {
+          "id": "core.bridge_builder",
+          "packId": "pack.starter_core",
+          "title": "Bridge Builder",
+          "description": "Build a road bridge across water (at least 3 tiles).",
+          "conditions": [
+            {
+              "type": "min_bridge_tiles",
+              "target": 3
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "core.take_a_ride",
+          "packId": "pack.starter_core",
+          "title": "Take a Ride",
+          "description": "Click a vehicle (or Follow Car) to ride along your streets.",
+          "conditions": [
+            {
+              "type": "event_flag",
+              "flag": "ride_along_used",
+              "label": "Ride along in a vehicle"
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "unlocksEntitlement": "ui.dashcam_badge",
+            "unlockLabel": "Driver Badge"
+          }
+        },
+        {
+          "id": "core.growing_town",
+          "packId": "pack.starter_core",
+          "title": "Growing Town",
+          "description": "Reach 100 residents living in your city.",
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 100
+            }
+          ],
+          "reward": {
+            "stars": 2
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "G1ndbsDlPwZCbVbawCNmv4wt3r0b9zVcT4qFIAoAxuEMrKOKt99FwVjSiPHxywJ8ywjZZF3S6yiogLXCI41JAw=="
+}

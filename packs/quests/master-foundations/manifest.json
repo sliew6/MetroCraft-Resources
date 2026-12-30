@@ -1,0 +1,189 @@
+{
+  "packId": "pack.master_foundations",
+  "version": "1.0.0",
+  "title": "Skyline Foundations",
+  "description": "Master shoreline water, pressurized piping, land value, smog control, and congestion-free towers.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "sprites": [
+    {
+      "key": "infra.solar_station",
+      "url": "solar-station.png",
+      "anchorX": 0.5,
+      "anchorY": 0.6304348,
+      "sha256": "8dc6fc7b011b75fbfd6e767358f4eba5b020ec24f38ba6284121073538cccdae"
+    },
+    {
+      "key": "landmark.botanical_dome",
+      "url": "botanical-dome.png",
+      "anchorX": 0.5,
+      "anchorY": 0.6607143,
+      "sha256": "e8a7ff23d108fc695e4fc71882a363a84268788be9028f6dcecd1fd95b14d4c6"
+    }
+  ],
+  "questPacks": [
+    {
+      "id": "pack.master_foundations",
+      "title": "Skyline Foundations",
+      "description": "Master shoreline water, pressurized piping, land value, smog control, and congestion-free towers.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 3,
+      "packReward": {
+        "unlocksEntitlement": "landmark.botanical_dome",
+        "unlockLabel": "Botanical Dome"
+      },
+      "quests": [
+        {
+          "id": "core.water_works",
+          "packId": "pack.master_foundations",
+          "title": "Water Works",
+          "description": "Build a shoreline Water Pump touching water for the 3x output bonus.",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "conditions": [
+            {
+              "type": "min_shoreline_pumps",
+              "target": 1
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 800
+          }
+        },
+        {
+          "id": "core.pipe_city",
+          "packId": "pack.master_foundations",
+          "title": "Pressurized Grid",
+          "description": "Connect 15 pressurized underground Water Pipe tiles to your pump.",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "prerequisiteIds": [
+            "core.water_works"
+          ],
+          "conditions": [
+            {
+              "type": "min_pipe_tiles",
+              "target": 15,
+              "pressurizedOnly": true
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 800
+          }
+        },
+        {
+          "id": "core.zero_dry_homes",
+          "packId": "pack.master_foundations",
+          "title": "Zero Dry Homes",
+          "description": "Supply water to 20+ zoned tiles with 0 dry Level 2+ buildings.",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "prerequisiteIds": [
+            "core.pipe_city"
+          ],
+          "conditions": [
+            {
+              "type": "min_watered_zones",
+              "target": 20,
+              "requireZeroDryHighDensity": true
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          }
+        },
+        {
+          "id": "core.green_shield",
+          "packId": "pack.master_foundations",
+          "title": "Prime Real Estate",
+          "description": "Raise Land Value to >= 70 on 10+ Residential tiles using parks or waterfront.",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "prerequisiteIds": [
+            "core.zero_dry_homes"
+          ],
+          "conditions": [
+            {
+              "type": "min_high_value_residential",
+              "minValue": 70,
+              "target": 10
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1200,
+            "unlocksEntitlement": "nature.wildlife_corridor",
+            "unlockLabel": "Wildlife Corridor"
+          }
+        },
+        {
+          "id": "core.fresh_air",
+          "packId": "pack.master_foundations",
+          "title": "Clean Air District",
+          "description": "Run 20+ Industrial tiles while keeping 0 Residential tiles above 25 pollution.",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "prerequisiteIds": [
+            "core.green_shield"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 4,
+              "target": 20
+            },
+            {
+              "type": "max_polluted_residential",
+              "threshold": 25,
+              "maxCount": 0
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1500,
+            "unlocksEntitlement": "infra.solar_station",
+            "unlockLabel": "Solar Power Station"
+          }
+        },
+        {
+          "id": "core.skyline",
+          "packId": "pack.master_foundations",
+          "title": "Master Skyline",
+          "description": "Maintain 3+ Level 3 towers with 0 congested roads (>65% load).",
+          "requiredFlags": [
+            "trafficCongestion"
+          ],
+          "prerequisiteIds": [
+            "core.fresh_air"
+          ],
+          "conditions": [
+            {
+              "type": "min_level_buildings",
+              "minLevel": 3,
+              "target": 3
+            },
+            {
+              "type": "max_congested_roads",
+              "threshold": 65,
+              "maxCount": 0
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2500
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "DxL71ESX+50OVbiD2Gbdew2AxP4mimRzlOTXwf49xoayggx6FedCRm2ymrVbILFMj3dXHavZUHbegPQF44/YBw=="
+}
