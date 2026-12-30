@@ -1,8 +1,0 @@
-{
-  "packs": [
-    "landmarks/harbor-lighthouse/manifest.json",
-    "quests/master-foundations/manifest.json",
-    "quests/mayor-essentials/manifest.json",
-    "quests/starter-core/manifest.json"
-  ]
-}

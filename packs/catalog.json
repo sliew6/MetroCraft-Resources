@@ -42,8 +42,8 @@
       "version": "1.0.0",
       "creditCost": 10,
       "isGift": true,
-      "manifestUrl": "landmarks/harbor-lighthouse/manifest.json",
-      "previewUrl": "landmarks/harbor-lighthouse/harbor-lighthouse.png"
+      "encryptedUrl": "landmarks/harbor-lighthouse/pack.enc",
+      "previewUrl": "landmarks/harbor-lighthouse/thumbnail.png"
     }
   ]
 }
