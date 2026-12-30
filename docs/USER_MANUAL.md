@@ -249,9 +249,9 @@ Click the **Festival** icon in the **View** rail to celebrate right over your ma
 ## 10. Store & Packs
 
 Open **Store & Packs** from the shopping-bag icon in the top bar (or **City Quests → Packs → Open Store & Packs**):
+- Official free packs and gifts load **automatically** from [MetroCraft-Resources](https://sliew6.github.io/MetroCraft-Resources/) (and fall back to the built-in copy when offline).
 - Filter by **All**, **Quest Packs**, or **Buildings**.
 - Browse free quest packs and claim the **Harbor Lighthouse** **Free Gift**.
-- Paste any compatible `catalog.json` or pack `manifest.json` URL into **Load URL** to install it live.
 - Downloading a quest pack **automatically downloads its associated reward building artwork** as well.
 - Every pack is verified with **Ed25519 signatures** and **SHA-256 hashes**, then cached locally for offline use. Removing an installed pack never deletes your city saves.
 

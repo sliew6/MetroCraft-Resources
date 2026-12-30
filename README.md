@@ -8,15 +8,11 @@ Official player documentation, free content packs, and community-created add-ons
 
 ## Install Packs in MetroCraft
 
-You can load this live catalog straight into the game with no app rebuild required:
+Official free packs load **automatically** inside **Store & Packs** in MetroCraft (and fall back cleanly to the built-in copy when offline):
 
 1. Open **MetroCraft**.
-2. Click the **Store & Packs** icon in the top bar (or open **City Quests `★` → Packs → Open Store & Packs**).
-3. Paste the catalog URL into the **Load URL** bar:
-   ```text
-   https://<your-username>.github.io/<repo-name>/packs/catalog.json
-   ```
-4. Click **Load URL**, then install any free pack or claim a gift.
+2. Click the **Store & Packs** icon in the top bar (or **City Quests `★` → Packs → Open Store & Packs**).
+3. Install any free pack or claim a gift with one click.
 
 All packs are verified in the browser with **Ed25519 signatures** and **SHA-256 sprite hashes**, then cached locally in your browser so they keep working offline.
 
