@@ -66,6 +66,72 @@
       "isGift": false,
       "manifestUrl": "maps/manhattan/manifest.json",
       "previewUrl": "maps/manhattan/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.seattle",
+      "title": "Seattle Sound",
+      "description": "Puget Sound, Elliott Bay, and waterfront peninsulas. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/seattle/manifest.json",
+      "previewUrl": "maps/seattle/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.boston",
+      "title": "Boston Harbor",
+      "description": "Boston Harbor coves, peninsulas, and inner harbor islands. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/boston/manifest.json",
+      "previewUrl": "maps/boston/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.sydney",
+      "title": "Sydney Harbour",
+      "description": "Winding Port Jackson coves, North Shore headlands, and harbour strait. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/sydney/manifest.json",
+      "previewUrl": "maps/sydney/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.singapore",
+      "title": "Singapore Island",
+      "description": "Island city-state framed by the Johor Strait, Marina Bay, and southern islands. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/singapore/manifest.json",
+      "previewUrl": "maps/singapore/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.hong_kong",
+      "title": "Victoria Harbour",
+      "description": "Hong Kong Island, Kowloon peninsula, and the sparkling harbour strait. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/hong-kong/manifest.json",
+      "previewUrl": "maps/hong-kong/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.tokyo",
+      "title": "Tokyo Bay",
+      "description": "Curved bayfront, Odaiba islands, and wide coastal harbor plain. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/tokyo/manifest.json",
+      "previewUrl": "maps/tokyo/thumbnail.png"
     }
   ]
 }
