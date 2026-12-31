@@ -46,6 +46,39 @@
       "previewUrl": "landmarks/harbor-lighthouse/thumbnail.png"
     },
     {
+      "packId": "pack.boat_docks",
+      "title": "Boat Docks",
+      "description": "Cozy timber pier with moored rowboat and warm lantern post. Gifted free to all builders!",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 10,
+      "isGift": true,
+      "encryptedUrl": "landmarks/boat-docks/pack.enc",
+      "previewUrl": "landmarks/boat-docks/thumbnail.png"
+    },
+    {
+      "packId": "pack.marina",
+      "title": "Marina",
+      "description": "Waterfront yacht marina with floating slips, sailboats, and club pavilion.",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 30,
+      "isGift": false,
+      "encryptedUrl": "landmarks/marina/pack.enc",
+      "previewUrl": "landmarks/marina/thumbnail.png"
+    },
+    {
+      "packId": "pack.ship_docks",
+      "title": "Ship Docks",
+      "description": "Heavy commercial cargo port with gantry cranes, container stacks, and moored freighter.",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 50,
+      "isGift": false,
+      "encryptedUrl": "landmarks/ship-docks/pack.enc",
+      "previewUrl": "landmarks/ship-docks/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
