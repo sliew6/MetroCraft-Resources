@@ -1,0 +1,213 @@
+{
+  "version": "1.0.0",
+  "wishes": [
+    {
+      "id": "nearby_tree",
+      "text": "Wishes there were trees next door!",
+      "stars": 1,
+      "sectors": ["R", "C"],
+      "conditions": [{ "type": "nearby_nature", "radius": 3, "minCount": 1, "label": "Nature nearby" }]
+    },
+    {
+      "id": "nearby_park",
+      "text": "Dreams of a cozy park nearby.",
+      "stars": 2,
+      "sectors": ["R", "C"],
+      "conditions": [{ "type": "nearby_park", "radius": 3, "minCount": 1, "label": "Park nearby" }]
+    },
+    {
+      "id": "nearby_shop",
+      "text": "Would love a corner shop within walking distance.",
+      "stars": 1,
+      "sectors": ["R"],
+      "conditions": [{ "type": "nearby_shop", "radius": 3, "minCount": 1, "label": "Shop nearby" }]
+    },
+    {
+      "id": "bridge_view",
+      "text": "Hopes to see a bridge or avenue close by.",
+      "stars": 2,
+      "sectors": ["R", "C"],
+      "conditions": [{ "type": "nearby_bridge_or_avenue", "radius": 3, "minCount": 1, "label": "Bridge or Avenue" }]
+    },
+    {
+      "id": "festival_day",
+      "text": "Excited for a festival in town!",
+      "stars": 2,
+      "sectors": ["R", "C", "I"],
+      "conditions": [{ "type": "active_festival", "label": "Active festival" }]
+    },
+    {
+      "id": "clean_air",
+      "text": "Wishes the air smelled fresher here.",
+      "stars": 2,
+      "sectors": ["R", "C"],
+      "requiredFlags": ["environmentFields"],
+      "conditions": [{ "type": "max_pollution", "threshold": 20, "label": "Pollution <= 20" }]
+    },
+    {
+      "id": "high_value",
+      "text": "Hopes this block becomes a favorite spot.",
+      "stars": 2,
+      "sectors": ["R", "C"],
+      "requiredFlags": ["environmentFields"],
+      "conditions": [{ "type": "min_land_value", "threshold": 60, "label": "Land value >= 60" }]
+    },
+    {
+      "id": "calm_traffic",
+      "text": "Wishes the street outside weren't so busy.",
+      "stars": 2,
+      "sectors": ["R", "C"],
+      "requireTraffic": true,
+      "conditions": [{ "type": "max_traffic_load", "radius": 2, "threshold": 50, "label": "Traffic <= 50" }]
+    },
+    {
+      "id": "quiet_green_home",
+      "text": "Dreams of a quiet, leafy street with clean air.",
+      "stars": 3,
+      "sectors": ["R"],
+      "fullOnly": true,
+      "requiredFlags": ["environmentFields"],
+      "requireTraffic": true,
+      "conditions": [
+        { "type": "max_pollution", "threshold": 15, "label": "Pollution <= 15" },
+        { "type": "nearby_nature", "radius": 2, "minCount": 1, "label": "Nature within 2" },
+        { "type": "max_traffic_load", "radius": 2, "threshold": 40, "label": "Traffic <= 40" }
+      ]
+    },
+    {
+      "id": "waterfront_retreat",
+      "text": "Hopes for running water, fresh air, and a shoreline breeze.",
+      "stars": 3,
+      "sectors": ["R"],
+      "fullOnly": true,
+      "requiredFlags": ["waterNetwork", "environmentFields"],
+      "conditions": [
+        { "type": "watered", "label": "Watered" },
+        { "type": "nearby_water", "radius": 3, "minCount": 1, "label": "Near shoreline" },
+        { "type": "min_land_value", "threshold": 65, "label": "Land value >= 65" }
+      ]
+    },
+    {
+      "id": "thriving_family_block",
+      "text": "Wishes the kids could walk to a shop and a park safely.",
+      "stars": 3,
+      "sectors": ["R"],
+      "fullOnly": true,
+      "requireTraffic": true,
+      "conditions": [
+        { "type": "nearby_shop", "radius": 3, "minCount": 1, "label": "Shop nearby" },
+        { "type": "nearby_park", "radius": 3, "minCount": 1, "label": "Park nearby" },
+        { "type": "max_traffic_load", "radius": 2, "threshold": 50, "label": "Traffic <= 50" }
+      ]
+    },
+    {
+      "id": "skyline_dreamer",
+      "text": "Ready to become a luxury tower with top-notch utilities!",
+      "stars": 4,
+      "sectors": ["R"],
+      "fullOnly": true,
+      "requiredFlags": ["powerNetwork", "waterNetwork", "environmentFields"],
+      "conditions": [
+        { "type": "powered", "label": "Powered" },
+        { "type": "watered", "label": "Watered" },
+        { "type": "min_land_value", "threshold": 70, "label": "Land value >= 70" },
+        { "type": "max_pollution", "threshold": 18, "label": "Pollution <= 18" }
+      ]
+    },
+    {
+      "id": "flagship_avenue",
+      "text": "Wants to open a flagship store on a smooth Wide Avenue!",
+      "stars": 3,
+      "sectors": ["C"],
+      "fullOnly": true,
+      "requiredFlags": ["environmentFields"],
+      "requireTraffic": true,
+      "conditions": [
+        { "type": "nearby_avenue", "radius": 2, "minCount": 1, "label": "Wide Avenue" },
+        { "type": "max_traffic_load", "radius": 2, "threshold": 60, "label": "Traffic <= 60" },
+        { "type": "min_land_value", "threshold": 60, "label": "Land value >= 60" }
+      ]
+    },
+    {
+      "id": "night_market_ready",
+      "text": "Hopes for a bustling festival night on a bright, watered block!",
+      "stars": 3,
+      "sectors": ["C"],
+      "fullOnly": true,
+      "requiredFlags": ["powerNetwork", "waterNetwork"],
+      "conditions": [
+        { "type": "powered", "label": "Powered" },
+        { "type": "watered", "label": "Watered" },
+        { "type": "active_festival", "label": "Active festival" }
+      ]
+    },
+    {
+      "id": "patio_cafe",
+      "text": "Dreams of outdoor tables with no smog and a park view.",
+      "stars": 3,
+      "sectors": ["C"],
+      "fullOnly": true,
+      "requiredFlags": ["environmentFields"],
+      "conditions": [
+        { "type": "max_pollution", "threshold": 20, "label": "Pollution <= 20" },
+        { "type": "nearby_park", "radius": 2, "minCount": 1, "label": "Park within 2" },
+        { "type": "nearby_residential", "radius": 3, "minCount": 2, "label": "2+ homes nearby" }
+      ]
+    },
+    {
+      "id": "bridge_gateway",
+      "text": "Wants to be the famous café by the river crossing.",
+      "stars": 3,
+      "sectors": ["C"],
+      "fullOnly": true,
+      "requiredFlags": ["powerNetwork"],
+      "requireTraffic": true,
+      "conditions": [
+        { "type": "nearby_bridge", "radius": 4, "minCount": 1, "label": "Bridge within 4" },
+        { "type": "powered", "label": "Powered" },
+        { "type": "max_traffic_load", "radius": 2, "threshold": 65, "label": "Traffic <= 65" }
+      ]
+    },
+    {
+      "id": "green_factory",
+      "text": "Wants to surround the workshop with trees to clean the air!",
+      "stars": 3,
+      "sectors": ["I"],
+      "fullOnly": true,
+      "requiredFlags": ["environmentFields"],
+      "conditions": [
+        { "type": "nearby_nature", "radius": 3, "minCount": 2, "label": "2+ nature (cluster)" },
+        { "type": "max_pollution", "threshold": 35, "label": "Pollution <= 35" }
+      ]
+    },
+    {
+      "id": "freight_express",
+      "text": "Needs steady power and an uncongested avenue for deliveries.",
+      "stars": 3,
+      "sectors": ["I"],
+      "fullOnly": true,
+      "requiredFlags": ["powerNetwork", "waterNetwork"],
+      "requireTraffic": true,
+      "conditions": [
+        { "type": "powered", "label": "Powered" },
+        { "type": "watered", "label": "Watered" },
+        { "type": "nearby_avenue", "radius": 2, "minCount": 1, "label": "Wide Avenue" },
+        { "type": "max_traffic_load", "radius": 2, "threshold": 45, "label": "Traffic <= 45" }
+      ]
+    },
+    {
+      "id": "golden_block",
+      "text": "Hopes our whole block celebrates together — fair taxes & full power!",
+      "stars": 4,
+      "sectors": ["R", "C", "I"],
+      "fullOnly": true,
+      "requiredFlags": ["economyBudget", "powerNetwork", "waterNetwork"],
+      "conditions": [
+        { "type": "max_tax_rate", "threshold": 9, "label": "All taxes <= 9%" },
+        { "type": "no_brownout", "label": "No brownout" },
+        { "type": "no_low_water", "label": "No low water" },
+        { "type": "active_festival", "label": "Active festival" }
+      ]
+    }
+  ]
+}

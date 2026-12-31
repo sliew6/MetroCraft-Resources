@@ -226,14 +226,42 @@ If treasury stays below **`-$10,000`** for **3 consecutive months** *(Finite Fun
 
 ## 9. Quests, Reward Buildings & Festivals
 
-### City Quests (`★`)
-Open the **City Quests** drawer to track bite-sized goals, earn **Town Pride (`★`)** stars, and unlock reward buildings across **Active**, **Done**, and **Packs** tabs:
+### City Quests (`★`) & Tiny Wishes
+Open the **City Quests** drawer to track bite-sized goals, earn **Town Pride (`★`)** stars, and unlock reward buildings across **Active**, **Wishes**, **Done**, and **Packs** tabs:
 
 - **First Steps** *(Free)* — 8 starter quests unlocking **Flower Meadow** (`F`) & **Town Clocktower** (`K`).
 - **Mayor's Desk** *(Free)* — 5-step sequential chain ending with *Tax Cut Boom* (2 profitable months at `≤ 7%` tax), unlocking **Wind Plaza** (`J`) & **Grand Fountain** (`G`, `2×2`).
 - **Skyline Foundations** *(Free)* — 6-step Full-mode chain unlocking **Solar Power Station** (`H`, `2×2`) & **Botanical Dome** (`N`, `2×2`).
 
 > Quest rewards belong to **each city** and are restored automatically when you load or import that city's save.
+
+### Named Shops & Tiny Wishes
+Every developed home, shop, or factory gets its own cozy name (like *"Mina's Bakery"* or *"Riverbend Cottage"*). Click any building with **Inspect (`Q`)** and tap **`✎`** to rename it anytime (up to 28 characters; clearing the name restores the default).
+
+Buildings occasionally display a small **heart speech-bubble** when they have a **Tiny Wish** (up to **3** active at once, or **5** in **Full** mode):
+- Open the **Wishes** tab in **City Quests (`★`)** and click any wish to jump straight to that building.
+- Wishes never expire with penalties — fulfilling one immediately awards **Town Pride (`★`)** stars (multi-factor Full-mode wishes award `+3 ★` to `+4 ★`!).
+
+#### Customizing Wishes (`config/wishes.json`)
+Wish templates live in a plain, unencrypted JSON file at **`config/wishes.json`** (no signing or recompiling required). Each wish entry supports:
+```json
+{
+  "id": "cozy_bakery_tree",
+  "text": "Wishes for a tree and a park view!",
+  "stars": 2,
+  "sectors": ["C"],
+  "fullOnly": false,
+  "requiredFlags": ["environmentFields"],
+  "requireTraffic": false,
+  "conditions": [
+    { "type": "nearby_nature", "radius": 3, "minCount": 1, "label": "Nature nearby" },
+    { "type": "max_pollution", "threshold": 20, "label": "Pollution <= 20" }
+  ]
+}
+```
+- **Supported fields:** `id`, `text`, `stars`, `sectors` (`"R"`, `"C"`, `"I"`), optional `fullOnly`, optional `requiredFlags` (`"powerNetwork"`, `"waterNetwork"`, `"environmentFields"`, `"economyBudget"`), optional `requireTraffic`, and `conditions` (all must be met).
+- **Supported condition types:** `nearby_nature`, `nearby_park`, `nearby_shop`, `nearby_residential`, `nearby_bridge_or_avenue`, `nearby_bridge`, `nearby_avenue`, `nearby_water`, `active_festival`, `powered`, `watered`, `max_pollution`, `min_land_value`, `max_traffic_load`, `max_tax_rate`, `no_brownout`, `no_low_water`.
+- Save your edits and refresh MetroCraft to load the updated wishes immediately.
 
 ### Joyful Pop-Up Festivals
 Click the **Festival** icon in the **View** rail to celebrate right over your map *(balloons, lanterns, and fireworks pan & zoom with your city; free in Starter mode)*:
