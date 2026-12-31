@@ -44,6 +44,28 @@
       "isGift": true,
       "encryptedUrl": "landmarks/harbor-lighthouse/pack.enc",
       "previewUrl": "landmarks/harbor-lighthouse/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.san_francisco",
+      "title": "San Francisco Bay",
+      "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/san-francisco/manifest.json",
+      "previewUrl": "maps/san-francisco/thumbnail.png"
+    },
+    {
+      "packId": "pack.map.manhattan",
+      "title": "Manhattan Harbor",
+      "description": "Hudson River, East River, and Upper New York Bay coastline. Mapzen Terrain Tiles (USGS / NOAA).",
+      "category": "maps",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "maps/manhattan/manifest.json",
+      "previewUrl": "maps/manhattan/thumbnail.png"
     }
   ]
 }
