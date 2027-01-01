@@ -79,6 +79,17 @@
       "previewUrl": "landmarks/ship-docks/thumbnail.png"
     },
     {
+      "packId": "pack.sf_landmarks",
+      "title": "San Francisco Landmarks",
+      "description": "6 iconic Bay Area landmarks: Golden Gate Bridge (1×10 drivable span), Transamerica Pyramid, Ferry Building, Palace of Fine Arts, Coit Tower & Painted Ladies.",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 80,
+      "isGift": false,
+      "encryptedUrl": "landmarks/sf-landmarks/pack.enc",
+      "previewUrl": "landmarks/sf-landmarks/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
