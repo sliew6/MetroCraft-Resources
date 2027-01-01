@@ -156,6 +156,17 @@
       "previewUrl": "themes/cyberpunk-neon/thumbnail.png"
     },
     {
+      "packId": "pack.theme_desert_oasis",
+      "title": "Desert Oasis & Bazaar",
+      "description": "Golden sand terrain, turquoise oasis water, date palm groves, sandstone stone paths, adobe & domed souk R/C buildings (day & night), plus Grand Bazaar, Oasis Palm Pool, Windcatcher Tower & Caravan Tent.",
+      "category": "themes",
+      "version": "1.0.0",
+      "creditCost": 140,
+      "isGift": false,
+      "encryptedUrl": "themes/desert-oasis/pack.enc",
+      "previewUrl": "themes/desert-oasis/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
