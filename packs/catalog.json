@@ -123,6 +123,17 @@
       "previewUrl": "landmarks/tokyo-landmarks/thumbnail.png"
     },
     {
+      "packId": "pack.theme_winter_snow",
+      "title": "Winter Snow & Holiday",
+      "description": "Seasonal theme: snow-covered terrain, icy water, frosted pines, drifting snowfall, crisp twilight, plus Holiday Tree Plaza (2×2) & Snowman Park (1×1).",
+      "category": "themes",
+      "version": "1.0.0",
+      "creditCost": 120,
+      "isGift": false,
+      "encryptedUrl": "themes/winter-snow/pack.enc",
+      "previewUrl": "themes/winter-snow/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
