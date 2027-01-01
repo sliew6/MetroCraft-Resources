@@ -145,6 +145,17 @@
       "previewUrl": "themes/kyoto-heritage/thumbnail.png"
     },
     {
+      "packId": "pack.theme_cyberpunk",
+      "title": "Cyberpunk Neon Rain",
+      "description": "Neo-Tokyo makeover: cyan rain streaks, wet-slate terrain, neon harbor water, glowing cyber R/C towers (day & night), neon stone paths, plus Hologram Tower, Neon Ramen Alley, VR Arcade Dome & Cyber Gate.",
+      "category": "themes",
+      "version": "1.0.1",
+      "creditCost": 150,
+      "isGift": false,
+      "encryptedUrl": "themes/cyberpunk-neon/pack.enc",
+      "previewUrl": "themes/cyberpunk-neon/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
