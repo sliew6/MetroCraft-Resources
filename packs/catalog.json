@@ -90,6 +90,17 @@
       "previewUrl": "landmarks/sf-landmarks/thumbnail.png"
     },
     {
+      "packId": "pack.boardwalk_amusement",
+      "title": "Boardwalk Amusement Pack",
+      "description": "3 seaside carnival landmarks: Grand Ferris Wheel (2×2, color-cycling night lights), Carousel Pavilion (1×1), and Boardwalk Pier (1×1 water + shore).",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 60,
+      "isGift": false,
+      "encryptedUrl": "landmarks/boardwalk-amusement/pack.enc",
+      "previewUrl": "landmarks/boardwalk-amusement/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
