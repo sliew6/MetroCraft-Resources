@@ -59,9 +59,9 @@
     {
       "packId": "pack.marina",
       "title": "Marina",
-      "description": "Waterfront yacht marina placed in water along any shoreline (4 auto-orientations).",
+      "description": "Waterfront yacht marina (2×2 water + shore, needs Power). 4 auto-orientations.",
       "category": "buildings",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "creditCost": 30,
       "isGift": false,
       "encryptedUrl": "landmarks/marina/pack.enc",
@@ -70,9 +70,9 @@
     {
       "packId": "pack.ship_docks",
       "title": "Ship Docks",
-      "description": "Heavy commercial cargo port placed in water along any shoreline (4 auto-orientations).",
+      "description": "Heavy cargo port (3×3 water + shore, needs Power & Water). Boosts Commercial & Industrial growth!",
       "category": "buildings",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "creditCost": 50,
       "isGift": false,
       "encryptedUrl": "landmarks/ship-docks/pack.enc",
