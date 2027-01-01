@@ -101,6 +101,17 @@
       "previewUrl": "landmarks/boardwalk-amusement/thumbnail.png"
     },
     {
+      "packId": "pack.cozy_garden",
+      "title": "Cozy Garden & Plaza Pack",
+      "description": "3 tranquil off-road parks: Japanese Zen Garden (2×2), Cherry Blossom Grove (1×1), and Bandstand Gazebo (1×1).",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 40,
+      "isGift": false,
+      "encryptedUrl": "landmarks/cozy-garden/pack.enc",
+      "previewUrl": "landmarks/cozy-garden/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
