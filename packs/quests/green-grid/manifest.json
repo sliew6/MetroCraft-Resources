@@ -1,0 +1,114 @@
+{
+  "packId": "pack.quest_green_grid",
+  "version": "1.0.0",
+  "title": "Green Grid Pioneer",
+  "description": "Standard strategy chain: power a growing city cleanly with zero Coal Plants and zero brownouts.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_green_grid",
+      "title": "Green Grid Pioneer",
+      "description": "Standard strategy chain: power a growing city cleanly with zero Coal Plants and zero brownouts.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 9,
+      "quests": [
+        {
+          "id": "green_grid.wind_starter",
+          "packId": "pack.quest_green_grid",
+          "title": "Wind Starter",
+          "description": "Build 3 Wind Turbines for clean local generation.",
+          "difficulty": "easy",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 6,
+              "target": 3
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "green_grid.no_coal_pledge",
+          "packId": "pack.quest_green_grid",
+          "title": "No-Coal Pledge",
+          "description": "Reach 120 residents without ever building a Coal Plant.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "prerequisiteIds": [
+            "green_grid.wind_starter"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 120
+            },
+            {
+              "type": "never_built_surface",
+              "surface": 5
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 750
+          }
+        },
+        {
+          "id": "green_grid.island_connector",
+          "packId": "pack.quest_green_grid",
+          "title": "Island Connector",
+          "description": "Run 4 overhead power line tiles across water.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "prerequisiteIds": [
+            "green_grid.no_coal_pledge"
+          ],
+          "conditions": [
+            {
+              "type": "min_water_power_lines",
+              "target": 4
+            }
+          ],
+          "reward": {
+            "stars": 2
+          }
+        },
+        {
+          "id": "green_grid.brownout_free",
+          "packId": "pack.quest_green_grid",
+          "title": "Brownout-Free Town",
+          "description": "Power 35 zoned tiles with zero brownout.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "powerNetwork"
+          ],
+          "prerequisiteIds": [
+            "green_grid.island_connector"
+          ],
+          "conditions": [
+            {
+              "type": "min_powered_zones",
+              "target": 35,
+              "requireNoBrownout": true
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1200
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "KcyNsEOx0WvhTpY2yERGN6at8usmlZ646pV1Jn02WY8aJeh3324+PhaZSoDV4dhsGMeaXauUxB0Io384ot1wAg=="
+}

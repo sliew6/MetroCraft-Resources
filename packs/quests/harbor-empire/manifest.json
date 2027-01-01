@@ -1,0 +1,129 @@
+{
+  "packId": "pack.quest_harbor_empire",
+  "version": "1.0.0",
+  "title": "Harbor Empire",
+  "description": "Start with free coastal roads, bridges, and Boat Docks, then grow into a full Marina and Ship Docks cargo port.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_harbor_empire",
+      "title": "Harbor Empire",
+      "description": "Start with free coastal roads, bridges, and Boat Docks, then grow into a full Marina and Ship Docks cargo port.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 4,
+      "quests": [
+        {
+          "id": "harbor.coastal_road",
+          "packId": "pack.quest_harbor_empire",
+          "title": "Coastal Road",
+          "description": "Lay down 12 road tiles to reach the shoreline.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 1,
+              "target": 12
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "harbor.span_water",
+          "packId": "pack.quest_harbor_empire",
+          "title": "Span the Water",
+          "description": "Build a bridge across water (at least 4 tiles).",
+          "prerequisiteIds": [
+            "harbor.coastal_road"
+          ],
+          "conditions": [
+            {
+              "type": "min_bridge_tiles",
+              "target": 4
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "harbor.gift_pier",
+          "packId": "pack.quest_harbor_empire",
+          "title": "First Pier",
+          "description": "Place a Boat Docks pier along your shoreline (Free Gift in Store).",
+          "prerequisiteIds": [
+            "harbor.span_water"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.boat_docks",
+              "label": "Boat Docks",
+              "target": 1,
+              "storePackId": "pack.boat_docks",
+              "storePackLabel": "Boat Docks (Free Gift)"
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 300
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "harbor.yacht_club",
+          "packId": "pack.quest_harbor_empire",
+          "title": "Yacht Club",
+          "description": "Build a waterfront Marina (Marina pack from Store).",
+          "prerequisiteIds": [
+            "harbor.gift_pier"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.marina",
+              "label": "Marina",
+              "target": 1,
+              "storePackId": "pack.marina",
+              "storePackLabel": "Marina"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 800
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "harbor.cargo_port",
+          "packId": "pack.quest_harbor_empire",
+          "title": "Cargo Port",
+          "description": "Build a heavy Ship Docks cargo port (Ship Docks pack from Store).",
+          "prerequisiteIds": [
+            "harbor.yacht_club"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ship_docks",
+              "label": "Ship Docks",
+              "target": 1,
+              "storePackId": "pack.ship_docks",
+              "storePackLabel": "Ship Docks"
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1500
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "KHiBStkzYlxpd8k01efSFCjJZyNlXll5DH3Ut/9oU1I64N5zsxXK/DLU0ESkseGC3XPGI69CQa9YzcGXNU1dDA=="
+}

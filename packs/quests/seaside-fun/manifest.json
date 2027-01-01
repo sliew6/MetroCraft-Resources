@@ -1,0 +1,124 @@
+{
+  "packId": "pack.quest_seaside_fun",
+  "version": "1.0.0",
+  "title": "Seaside Fun & Gardens",
+  "description": "Create pedestrian stone paths and green parks, then crown your district with a Zen Garden and Grand Ferris Wheel.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_seaside_fun",
+      "title": "Seaside Fun & Gardens",
+      "description": "Create pedestrian stone paths and green parks, then crown your district with a Zen Garden and Grand Ferris Wheel.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 5,
+      "quests": [
+        {
+          "id": "seaside.garden_stroll",
+          "packId": "pack.quest_seaside_fun",
+          "title": "Garden Stroll",
+          "description": "Lay down 8 pedestrian Stone Path tiles (hotkey I).",
+          "conditions": [
+            {
+              "type": "min_stone_path_tiles",
+              "target": 8
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "seaside.pocket_oasis",
+          "packId": "pack.quest_seaside_fun",
+          "title": "Pocket Oasis",
+          "description": "Place 6 nature tiles (Tree Groves, Pocket Parks, or Pond Gardens).",
+          "prerequisiteIds": [
+            "seaside.garden_stroll"
+          ],
+          "conditions": [
+            {
+              "type": "min_nature_tiles",
+              "target": 6
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "seaside.growing_crowd",
+          "packId": "pack.quest_seaside_fun",
+          "title": "Growing Crowd",
+          "description": "Reach 60 residents to bring visitors to your promenade.",
+          "prerequisiteIds": [
+            "seaside.pocket_oasis"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 60
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 300
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "seaside.tranquil_zen",
+          "packId": "pack.quest_seaside_fun",
+          "title": "Tranquil Zen",
+          "description": "Place a Japanese Zen Garden (Cozy Garden & Plaza Pack from Store).",
+          "prerequisiteIds": [
+            "seaside.growing_crowd"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.cg_zen_garden",
+              "label": "Zen Garden",
+              "target": 1,
+              "storePackId": "pack.cozy_garden",
+              "storePackLabel": "Cozy Garden Pack"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 600
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "seaside.boardwalk_lights",
+          "packId": "pack.quest_seaside_fun",
+          "title": "Boardwalk Lights",
+          "description": "Build a Grand Ferris Wheel (Boardwalk Amusement Pack from Store).",
+          "prerequisiteIds": [
+            "seaside.tranquil_zen"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.bw_ferris_wheel",
+              "label": "Grand Ferris Wheel",
+              "target": 1,
+              "storePackId": "pack.boardwalk_amusement",
+              "storePackLabel": "Boardwalk Amusement Pack"
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1200
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "PomHrLDeHM3PIrhizP02vbSbFr6YdpY0KLubl7EZBd9A8iy5TyhglzDnVcJA7Ol4TAw81RHxDN/g7cEusNWgAw=="
+}

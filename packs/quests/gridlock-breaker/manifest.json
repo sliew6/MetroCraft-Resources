@@ -1,0 +1,102 @@
+{
+  "packId": "pack.quest_gridlock_breaker",
+  "version": "1.0.0",
+  "title": "Gridlock Breaker",
+  "description": "Full strategy chain: scale vehicles, density, and avenues without traffic congestion.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_gridlock_breaker",
+      "title": "Gridlock Breaker",
+      "description": "Full strategy chain: scale vehicles, density, and avenues without traffic congestion.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 12,
+      "quests": [
+        {
+          "id": "gridlock.commuter_wave",
+          "packId": "pack.quest_gridlock_breaker",
+          "title": "Commuter Wave",
+          "description": "Have 40 active vehicles driving across your streets.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "trafficCongestion"
+          ],
+          "conditions": [
+            {
+              "type": "min_active_vehicles",
+              "target": 40
+            }
+          ],
+          "reward": {
+            "stars": 2
+          }
+        },
+        {
+          "id": "gridlock.smooth_arterial",
+          "packId": "pack.quest_gridlock_breaker",
+          "title": "Smooth Arterial",
+          "description": "Maintain 15 Level 2+ buildings with 0 congested roads (>65% load).",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "trafficCongestion"
+          ],
+          "prerequisiteIds": [
+            "gridlock.commuter_wave"
+          ],
+          "conditions": [
+            {
+              "type": "min_level_buildings",
+              "minLevel": 2,
+              "target": 15
+            },
+            {
+              "type": "max_congested_roads",
+              "threshold": 65,
+              "maxCount": 0
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1500
+          }
+        },
+        {
+          "id": "gridlock.downtown_rush",
+          "packId": "pack.quest_gridlock_breaker",
+          "title": "Downtown Rush",
+          "description": "Keep 6 Level 3 towers, 60+ active vehicles, and 0 congested roads (>60% load).",
+          "difficulty": "master",
+          "requiredFlags": [
+            "trafficCongestion"
+          ],
+          "prerequisiteIds": [
+            "gridlock.smooth_arterial"
+          ],
+          "conditions": [
+            {
+              "type": "min_level_buildings",
+              "minLevel": 3,
+              "target": 6
+            },
+            {
+              "type": "min_active_vehicles",
+              "target": 60
+            },
+            {
+              "type": "max_congested_roads",
+              "threshold": 60,
+              "maxCount": 0
+            }
+          ],
+          "reward": {
+            "stars": 5,
+            "cash": 3000
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "AH1NmUrp8E/WR8w0rA5u42rSRd/wLnBwxB/YXppx99aantBGdza1XEtOMQ5tM1nUuVCv/NBbxeZqT8LafHwzDA=="
+}

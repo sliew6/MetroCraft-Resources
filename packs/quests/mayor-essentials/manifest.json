@@ -54,7 +54,8 @@
             "cash": 500,
             "unlocksEntitlement": "prop.wind_plaza",
             "unlockLabel": "Wind Plaza"
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.power_link",
@@ -76,7 +77,8 @@
           "reward": {
             "stars": 1,
             "cash": 400
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.lights_on",
@@ -99,7 +101,8 @@
           "reward": {
             "stars": 2,
             "cash": 600
-          }
+          },
+          "difficulty": "medium"
         },
         {
           "id": "core.heavy_power",
@@ -122,7 +125,8 @@
           "reward": {
             "stars": 2,
             "cash": 1000
-          }
+          },
+          "difficulty": "medium"
         },
         {
           "id": "core.tax_cut_boom",
@@ -149,10 +153,11 @@
           "reward": {
             "stars": 2,
             "cash": 750
-          }
+          },
+          "difficulty": "medium"
         }
       ]
     }
   ],
-  "signature": "wOywHL+pg9FzmMHkPqdegqFu0EfBc/oY26Vzc+Jx6/oWNeRooAl3MoqRUN5f19vFNKTGacQfEyiW6t803cEtCQ=="
+  "signature": "LLsrJ5FJfklf+T1yLgtiNe6MweunCsR6V52Eg4RYEstGlCOIqAaZX/z0pqbsPiQAvp2UUeiu10zs73MkVYROAg=="
 }

@@ -51,7 +51,8 @@
           "reward": {
             "stars": 2,
             "cash": 800
-          }
+          },
+          "difficulty": "medium"
         },
         {
           "id": "core.pipe_city",
@@ -74,7 +75,8 @@
           "reward": {
             "stars": 2,
             "cash": 800
-          }
+          },
+          "difficulty": "medium"
         },
         {
           "id": "core.zero_dry_homes",
@@ -97,7 +99,8 @@
           "reward": {
             "stars": 2,
             "cash": 1000
-          }
+          },
+          "difficulty": "hard"
         },
         {
           "id": "core.green_shield",
@@ -122,7 +125,8 @@
             "cash": 1200,
             "unlocksEntitlement": "nature.wildlife_corridor",
             "unlockLabel": "Wildlife Corridor"
-          }
+          },
+          "difficulty": "hard"
         },
         {
           "id": "core.fresh_air",
@@ -152,7 +156,8 @@
             "cash": 1500,
             "unlocksEntitlement": "infra.solar_station",
             "unlockLabel": "Solar Power Station"
-          }
+          },
+          "difficulty": "hard"
         },
         {
           "id": "core.skyline",
@@ -180,10 +185,11 @@
           "reward": {
             "stars": 4,
             "cash": 2500
-          }
+          },
+          "difficulty": "master"
         }
       ]
     }
   ],
-  "signature": "DxL71ESX+50OVbiD2Gbdew2AxP4mimRzlOTXwf49xoayggx6FedCRm2ymrVbILFMj3dXHavZUHbegPQF44/YBw=="
+  "signature": "abn+3XwO3iC/y8CmdU0DsCTdhOjwvIIQYBWOaJ4td6RIav+c7+6j1lULRlBQA/E8fhfIJseNP9X0oeKQwG5kBg=="
 }

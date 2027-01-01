@@ -1,0 +1,125 @@
+{
+  "packId": "pack.quest_tokyo_tour",
+  "version": "1.0.0",
+  "title": "Tokyo Bay Tour",
+  "description": "Grow bustling shops, bridges, and neighborhoods, then finish with Tokyo Tower and the Rainbow Bridge.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_tokyo_tour",
+      "title": "Tokyo Bay Tour",
+      "description": "Grow bustling shops, bridges, and neighborhoods, then finish with Tokyo Tower and the Rainbow Bridge.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 7,
+      "quests": [
+        {
+          "id": "tokyo_tour.neon_avenue",
+          "packId": "pack.quest_tokyo_tour",
+          "title": "Shopping Avenue",
+          "description": "Zone 10 Commercial tiles for a lively district.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 3,
+              "target": 10
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "tokyo_tour.bay_crossing",
+          "packId": "pack.quest_tokyo_tour",
+          "title": "Bay Crossing",
+          "description": "Build 5 bridge tiles across open water.",
+          "prerequisiteIds": [
+            "tokyo_tour.neon_avenue"
+          ],
+          "conditions": [
+            {
+              "type": "min_bridge_tiles",
+              "target": 5
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "tokyo_tour.bustling_ward",
+          "packId": "pack.quest_tokyo_tour",
+          "title": "Bustling Ward",
+          "description": "Reach 100 residents living in your city.",
+          "prerequisiteIds": [
+            "tokyo_tour.bay_crossing"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 100
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "tokyo_tour.red_tower",
+          "packId": "pack.quest_tokyo_tour",
+          "title": "Red Tower",
+          "description": "Place Tokyo Tower (Tokyo Bay Landmarks pack from Store).",
+          "prerequisiteIds": [
+            "tokyo_tour.bustling_ward"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.tk_tokyo_tower",
+              "label": "Tokyo Tower",
+              "target": 1,
+              "storePackId": "pack.tokyo_landmarks",
+              "storePackLabel": "Tokyo Bay Landmarks"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "tokyo_tour.rainbow_span",
+          "packId": "pack.quest_tokyo_tour",
+          "title": "Rainbow Span",
+          "description": "Build the Rainbow Bridge (Tokyo Bay Landmarks pack from Store).",
+          "prerequisiteIds": [
+            "tokyo_tour.red_tower"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.tk_rainbow_bridge",
+              "label": "Rainbow Bridge",
+              "target": 1,
+              "storePackId": "pack.tokyo_landmarks",
+              "storePackLabel": "Tokyo Bay Landmarks"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2000
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "kC7I34rum67nWBOjloqgi4c/5z+zgK4x06qrPo9/OGlCTXVQLPSO0SXIjYrtnhK9BZvz9vUJGEBDfRlWi/1mBg=="
+}

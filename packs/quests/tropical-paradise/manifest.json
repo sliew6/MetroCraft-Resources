@@ -1,0 +1,129 @@
+{
+  "packId": "pack.quest_tropical_paradise",
+  "version": "1.0.0",
+  "title": "Island Paradise",
+  "description": "Free sunny island quest chain! Lay boardwalk paths, then finish with the Tropical Pack.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_tropical_paradise",
+      "title": "Island Paradise",
+      "description": "Free sunny island quest chain! Lay boardwalk paths, then finish with the Tropical Pack.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 18,
+      "quests": [
+        {
+          "id": "trop_q.boardwalk",
+          "packId": "pack.quest_tropical_paradise",
+          "title": "Beach Boardwalk",
+          "description": "Lay 8 pedestrian Stone Path tiles.",
+          "conditions": [
+            {
+              "type": "min_stone_path_tiles",
+              "target": 8
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "trop_q.sunny_town",
+          "packId": "pack.quest_tropical_paradise",
+          "title": "Sunny Town",
+          "description": "Reach 90 residents living in your island city.",
+          "prerequisiteIds": [
+            "trop_q.boardwalk"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 90
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "trop_q.surf_shack",
+          "packId": "pack.quest_tropical_paradise",
+          "title": "Surf Break",
+          "description": "Place a Surf Shack (Tropical Pack from Store).",
+          "prerequisiteIds": [
+            "trop_q.sunny_town"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.tr_surf_shack",
+              "label": "Surf Shack",
+              "target": 1,
+              "storePackId": "pack.theme_tropical",
+              "storePackLabel": "Tropical Pack"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 600
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "trop_q.waterfall",
+          "packId": "pack.quest_tropical_paradise",
+          "title": "Lagoon Falls",
+          "description": "Place a Waterfall Garden (Tropical Pack from Store).",
+          "prerequisiteIds": [
+            "trop_q.surf_shack"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.tr_waterfall",
+              "label": "Waterfall Garden",
+              "target": 1,
+              "storePackId": "pack.theme_tropical",
+              "storePackLabel": "Tropical Pack"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 900
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "trop_q.overwater_bungalow",
+          "packId": "pack.quest_tropical_paradise",
+          "title": "Overwater Retreat",
+          "description": "Build an Overwater Bungalow on the shore (Tropical Pack from Store).",
+          "prerequisiteIds": [
+            "trop_q.waterfall"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.tr_bungalow",
+              "label": "Overwater Bungalow",
+              "target": 1,
+              "storePackId": "pack.theme_tropical",
+              "storePackLabel": "Tropical Pack"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2000
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "zrF7g8fPX11cEN0XnpiFQDCu/iBTO5357Gt1YDvIVcLIIAyviDfXCvcy9rpKuBLRqwjAPXnRGu1ipa9e/RaNCg=="
+}

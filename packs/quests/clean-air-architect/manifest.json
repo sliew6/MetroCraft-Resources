@@ -1,0 +1,128 @@
+{
+  "packId": "pack.quest_clean_air",
+  "version": "1.0.0",
+  "title": "Clean Air Architect",
+  "description": "Full strategy chain: expand Industry while keeping neighborhoods smog-free and coal-free.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_clean_air",
+      "title": "Clean Air Architect",
+      "description": "Full strategy chain: expand Industry while keeping neighborhoods smog-free and coal-free.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 10,
+      "quests": [
+        {
+          "id": "clean_air.green_buffer",
+          "packId": "pack.quest_clean_air",
+          "title": "Green Buffer",
+          "description": "Build a connected cluster of 8 nature tiles.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "conditions": [
+            {
+              "type": "min_green_cluster",
+              "target": 8
+            }
+          ],
+          "reward": {
+            "stars": 2
+          }
+        },
+        {
+          "id": "clean_air.zero_smog_industry",
+          "packId": "pack.quest_clean_air",
+          "title": "Zero-Smog Industry",
+          "description": "Run 25 Industrial tiles with 0 Residential tiles above 25 pollution.",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "prerequisiteIds": [
+            "clean_air.green_buffer"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 4,
+              "target": 25
+            },
+            {
+              "type": "max_polluted_residential",
+              "threshold": 25,
+              "maxCount": 0
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1200
+          }
+        },
+        {
+          "id": "clean_air.coal_free_metro",
+          "packId": "pack.quest_clean_air",
+          "title": "Coal-Free Metropolis",
+          "description": "Reach 400 residents with 0 Coal Plants built and 0 polluted homes.",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "prerequisiteIds": [
+            "clean_air.zero_smog_industry"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 400
+            },
+            {
+              "type": "never_built_surface",
+              "surface": 5
+            },
+            {
+              "type": "max_polluted_residential",
+              "threshold": 25,
+              "maxCount": 0
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2000
+          }
+        },
+        {
+          "id": "clean_air.eco_finale",
+          "packId": "pack.quest_clean_air",
+          "title": "Eco Sanctuary",
+          "description": "Place a Japanese Zen Garden (Cozy Garden Pack from Store) to celebrate clean air.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "prerequisiteIds": [
+            "clean_air.coal_free_metro"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.cg_zen_garden",
+              "label": "Zen Garden",
+              "target": 1,
+              "storePackId": "pack.cozy_garden",
+              "storePackLabel": "Cozy Garden Pack"
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1500
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "HbUe7If0BR6llR38qWITzj8I0v4NYrr/KbadTeR4kbcm3FjaWRfl3rTFzIHZw2G252h0KFTlx+uPgkR0Ir5UCQ=="
+}

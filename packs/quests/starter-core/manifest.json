@@ -48,7 +48,8 @@
           ],
           "reward": {
             "stars": 1
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.welcome_home",
@@ -67,7 +68,8 @@
           ],
           "reward": {
             "stars": 1
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.open_business",
@@ -91,7 +93,8 @@
           ],
           "reward": {
             "stars": 1
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.first_growth",
@@ -109,7 +112,8 @@
           ],
           "reward": {
             "stars": 1
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.green_block",
@@ -129,7 +133,8 @@
             "stars": 1,
             "unlocksEntitlement": "nature.flower_meadow",
             "unlockLabel": "Flower Meadow"
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.bridge_builder",
@@ -147,7 +152,8 @@
           ],
           "reward": {
             "stars": 1
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.take_a_ride",
@@ -168,7 +174,8 @@
             "stars": 1,
             "unlocksEntitlement": "ui.dashcam_badge",
             "unlockLabel": "Driver Badge"
-          }
+          },
+          "difficulty": "easy"
         },
         {
           "id": "core.growing_town",
@@ -186,10 +193,11 @@
           ],
           "reward": {
             "stars": 2
-          }
+          },
+          "difficulty": "easy"
         }
       ]
     }
   ],
-  "signature": "MNhb1aX4XLeIIvTEExwD7KreHQjlwfgrdv3mkUhlbJbuuCHu+1ai+vDJcLHm4cPgDxbPsChJ/rji6ltBg/BUBA=="
+  "signature": "5g9YIzyLCEOgWjrSCFnzwL0SF9PIQTJ1Zuj6upJlzZuYtBdVPMrCyM1TZGIW/QgAapw7xsA1SuapQ7eR5+LvCg=="
 }

@@ -1,0 +1,129 @@
+{
+  "packId": "pack.quest_kyoto_trail",
+  "version": "1.0.0",
+  "title": "Kyoto Heritage Trail",
+  "description": "Free cultural quest chain! Lay pedestrian stone paths, then complete it with the Kyoto Heritage theme pack.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_kyoto_trail",
+      "title": "Kyoto Heritage Trail",
+      "description": "Free cultural quest chain! Lay pedestrian stone paths, then complete it with the Kyoto Heritage theme pack.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 15,
+      "quests": [
+        {
+          "id": "kyoto_q.stone_alley",
+          "packId": "pack.quest_kyoto_trail",
+          "title": "Old Stone Alley",
+          "description": "Lay 10 pedestrian Stone Path tiles.",
+          "conditions": [
+            {
+              "type": "min_stone_path_tiles",
+              "target": 10
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "kyoto_q.garden_ward",
+          "packId": "pack.quest_kyoto_trail",
+          "title": "Garden Ward",
+          "description": "Reach 80 residents living in your city.",
+          "prerequisiteIds": [
+            "kyoto_q.stone_alley"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 80
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "kyoto_q.bamboo_walk",
+          "packId": "pack.quest_kyoto_trail",
+          "title": "Bamboo Walk",
+          "description": "Plant 2 Bamboo Groves (Kyoto Heritage pack from Store).",
+          "prerequisiteIds": [
+            "kyoto_q.garden_ward"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ky_bamboo_grove",
+              "label": "Bamboo Grove",
+              "target": 2,
+              "storePackId": "pack.theme_kyoto",
+              "storePackLabel": "Kyoto Heritage (Sakura Spring)"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 500
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "kyoto_q.tea_stop",
+          "packId": "pack.quest_kyoto_trail",
+          "title": "Quiet Tea Stop",
+          "description": "Place a Tea House Garden (Kyoto Heritage pack from Store).",
+          "prerequisiteIds": [
+            "kyoto_q.bamboo_walk"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ky_tea_house",
+              "label": "Tea House Garden",
+              "target": 1,
+              "storePackId": "pack.theme_kyoto",
+              "storePackLabel": "Kyoto Heritage (Sakura Spring)"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 750
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "kyoto_q.golden_pavilion",
+          "packId": "pack.quest_kyoto_trail",
+          "title": "Golden Reflection",
+          "description": "Build the Golden Pavilion (Kyoto Heritage pack from Store).",
+          "prerequisiteIds": [
+            "kyoto_q.tea_stop"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ky_golden_pavilion",
+              "label": "Golden Pavilion",
+              "target": 1,
+              "storePackId": "pack.theme_kyoto",
+              "storePackLabel": "Kyoto Heritage (Sakura Spring)"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2000
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "i6X8a51E5d2aiTdWjIGVVQrymPufB32BPfizeuemWkOwDWpcwGvu8uZgw3fgK+4BqryvA5zyVggWp7Q1/LwmCg=="
+}

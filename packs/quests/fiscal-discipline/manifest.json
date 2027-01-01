@@ -1,0 +1,126 @@
+{
+  "packId": "pack.quest_fiscal_discipline",
+  "version": "1.0.0",
+  "title": "Fiscal Discipline",
+  "description": "Standard strategy chain: balance taxes, build surplus cashflow, and grow rapidly before the deadline.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_fiscal_discipline",
+      "title": "Fiscal Discipline",
+      "description": "Standard strategy chain: balance taxes, build surplus cashflow, and grow rapidly before the deadline.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 8,
+      "quests": [
+        {
+          "id": "fiscal.steady_books",
+          "packId": "pack.quest_fiscal_discipline",
+          "title": "Steady Books",
+          "description": "Stay cashflow-positive for 2 consecutive months.",
+          "difficulty": "easy",
+          "requiredFlags": [
+            "economyBudget"
+          ],
+          "conditions": [
+            {
+              "type": "positive_cashflow_months",
+              "target": 2
+            }
+          ],
+          "reward": {
+            "stars": 1
+          }
+        },
+        {
+          "id": "fiscal.low_tax_magnet",
+          "packId": "pack.quest_fiscal_discipline",
+          "title": "Low-Tax Magnet",
+          "description": "Keep all R/C/I taxes <= 7% and stay profitable for 3 full consecutive months.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "economyBudget"
+          ],
+          "prerequisiteIds": [
+            "fiscal.steady_books"
+          ],
+          "conditions": [
+            {
+              "type": "max_tax_rate",
+              "maxPct": 7
+            },
+            {
+              "type": "low_tax_positive_months",
+              "maxPct": 7,
+              "target": 3
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 600
+          }
+        },
+        {
+          "id": "fiscal.treasury_surplus",
+          "packId": "pack.quest_fiscal_discipline",
+          "title": "Treasury Surplus",
+          "description": "Reach monthly net income >= $500 while keeping all taxes <= 8%.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "economyBudget"
+          ],
+          "prerequisiteIds": [
+            "fiscal.low_tax_magnet"
+          ],
+          "conditions": [
+            {
+              "type": "max_tax_rate",
+              "maxPct": 8
+            },
+            {
+              "type": "min_monthly_net",
+              "target": 500
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          }
+        },
+        {
+          "id": "fiscal.speed_growth",
+          "packId": "pack.quest_fiscal_discipline",
+          "title": "Speed Growth",
+          "description": "Reach 250 residents before Month 18.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "economyBudget"
+          ],
+          "prerequisiteIds": [
+            "fiscal.treasury_surplus"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 250
+            },
+            {
+              "type": "max_month",
+              "limit": 18
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1200
+          },
+          "consolationReward": {
+            "stars": 1,
+            "cash": 300
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "jvD6nZx0QeqHY2ju7ouPv8jYIg4TY/a8W4MK2dfHCeicJZeJTWmI/rHZv54udD/M66MpqQYE5td+5hmllNZjDQ=="
+}

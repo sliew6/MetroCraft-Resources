@@ -1,0 +1,115 @@
+{
+  "packId": "pack.quest_water_baron",
+  "version": "1.0.0",
+  "title": "Water Baron",
+  "description": "Full strategy chain: master shoreline pumps, pressurized spines, and zero dry upgrades.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_water_baron",
+      "title": "Water Baron",
+      "description": "Full strategy chain: master shoreline pumps, pressurized spines, and zero dry upgrades.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 11,
+      "quests": [
+        {
+          "id": "water_baron.shoreline_intake",
+          "packId": "pack.quest_water_baron",
+          "title": "Shoreline Intake",
+          "description": "Build 2 shoreline Water Pumps touching water.",
+          "difficulty": "medium",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "conditions": [
+            {
+              "type": "min_shoreline_pumps",
+              "target": 2
+            }
+          ],
+          "reward": {
+            "stars": 2
+          }
+        },
+        {
+          "id": "water_baron.pressure_spine",
+          "packId": "pack.quest_water_baron",
+          "title": "High-Pressure Spine",
+          "description": "Connect 40 pressurized underground Water Pipe tiles.",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "prerequisiteIds": [
+            "water_baron.shoreline_intake"
+          ],
+          "conditions": [
+            {
+              "type": "min_pipe_tiles",
+              "target": 40,
+              "pressurizedOnly": true
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          }
+        },
+        {
+          "id": "water_baron.waterproof_skyline",
+          "packId": "pack.quest_water_baron",
+          "title": "Waterproof Skyline",
+          "description": "Water 50 zoned tiles with 0 dry Level 2+ buildings.",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "prerequisiteIds": [
+            "water_baron.pressure_spine"
+          ],
+          "conditions": [
+            {
+              "type": "min_watered_zones",
+              "target": 50,
+              "requireZeroDryHighDensity": true
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1500
+          }
+        },
+        {
+          "id": "water_baron.harbor_authority",
+          "packId": "pack.quest_water_baron",
+          "title": "Harbor Authority",
+          "description": "Build a Ship Docks cargo port (Ship Docks pack from Store).",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "waterNetwork"
+          ],
+          "prerequisiteIds": [
+            "water_baron.waterproof_skyline"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ship_docks",
+              "label": "Ship Docks",
+              "target": 1,
+              "storePackId": "pack.ship_docks",
+              "storePackLabel": "Ship Docks"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2500
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "kwxWDHN1/voinKw26uAWvwtDTEWnBYJx5HvjH8HsxHcG//6p0ap3ZRK83HV1Orpodg4uMz3Xl5yNInUhzJZIAw=="
+}

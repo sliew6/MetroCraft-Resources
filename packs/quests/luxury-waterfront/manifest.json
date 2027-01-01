@@ -1,0 +1,139 @@
+{
+  "packId": "pack.quest_luxury_waterfront",
+  "version": "1.0.0",
+  "title": "Luxury Waterfront",
+  "description": "Master strategy chain: unite high Land Value, clean air, surplus profit, and rapid skyscraper growth.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_luxury_waterfront",
+      "title": "Luxury Waterfront",
+      "description": "Master strategy chain: unite high Land Value, clean air, surplus profit, and rapid skyscraper growth.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 13,
+      "quests": [
+        {
+          "id": "luxury.prime_coast",
+          "packId": "pack.quest_luxury_waterfront",
+          "title": "Prime Coast",
+          "description": "Raise Land Value >= 75 on 20 Residential tiles.",
+          "difficulty": "hard",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "conditions": [
+            {
+              "type": "min_high_value_residential",
+              "minValue": 75,
+              "target": 20
+            }
+          ],
+          "reward": {
+            "stars": 3
+          }
+        },
+        {
+          "id": "luxury.prosperous_paradise",
+          "packId": "pack.quest_luxury_waterfront",
+          "title": "Prosperous Paradise",
+          "description": "Hold 25 R tiles at Land Value >= 75, 0 polluted homes, and >= $800/mo net profit.",
+          "difficulty": "master",
+          "requiredFlags": [
+            "environmentFields",
+            "economyBudget"
+          ],
+          "prerequisiteIds": [
+            "luxury.prime_coast"
+          ],
+          "conditions": [
+            {
+              "type": "min_high_value_residential",
+              "minValue": 75,
+              "target": 25
+            },
+            {
+              "type": "max_polluted_residential",
+              "threshold": 25,
+              "maxCount": 0
+            },
+            {
+              "type": "min_monthly_net",
+              "target": 800
+            }
+          ],
+          "reward": {
+            "stars": 5,
+            "cash": 3000
+          }
+        },
+        {
+          "id": "luxury.golden_deadline",
+          "packId": "pack.quest_luxury_waterfront",
+          "title": "Golden Deadline",
+          "description": "Reach 500 residents and 5 Level 3 towers before Month 36.",
+          "difficulty": "master",
+          "requiredFlags": [
+            "environmentFields",
+            "economyBudget"
+          ],
+          "prerequisiteIds": [
+            "luxury.prosperous_paradise"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 500
+            },
+            {
+              "type": "min_level_buildings",
+              "minLevel": 3,
+              "target": 5
+            },
+            {
+              "type": "max_month",
+              "limit": 36
+            }
+          ],
+          "reward": {
+            "stars": 6,
+            "cash": 5000
+          },
+          "consolationReward": {
+            "stars": 2,
+            "cash": 1000
+          }
+        },
+        {
+          "id": "luxury.crown_jewel",
+          "packId": "pack.quest_luxury_waterfront",
+          "title": "Crown Jewel",
+          "description": "Place a waterfront Marina (Marina pack from Store) to finish your showcase coast.",
+          "difficulty": "master",
+          "requiredFlags": [
+            "environmentFields"
+          ],
+          "prerequisiteIds": [
+            "luxury.golden_deadline"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.marina",
+              "label": "Marina",
+              "target": 1,
+              "storePackId": "pack.marina",
+              "storePackLabel": "Marina"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2500
+          }
+        }
+      ]
+    }
+  ],
+  "signature": "422Mf77xE3Ro5UnFEx3h8BLyeABpMlwKa965KZZ8cjgNLxfsGZThP4Ka/wIdPuzcMg8sePW8OfyHYCL4FHEMCg=="
+}

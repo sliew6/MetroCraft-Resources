@@ -1,0 +1,134 @@
+{
+  "packId": "pack.quest_winter_wonderland",
+  "version": "1.0.0",
+  "title": "Winter Wonderland",
+  "description": "Free festive quest chain! Start with a cozy town, then finish with the Winter Snow & Holiday theme pack.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_winter_wonderland",
+      "title": "Winter Wonderland",
+      "description": "Free festive quest chain! Start with a cozy town, then finish with the Winter Snow & Holiday theme pack.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 14,
+      "quests": [
+        {
+          "id": "winter_q.frosty_lane",
+          "packId": "pack.quest_winter_wonderland",
+          "title": "Frosty Lane",
+          "description": "Build 8 roads and 4 nature tiles to welcome winter visitors.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 1,
+              "target": 8
+            },
+            {
+              "type": "min_nature_tiles",
+              "target": 4
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "winter_q.cozy_village",
+          "packId": "pack.quest_winter_wonderland",
+          "title": "Cozy Village",
+          "description": "Reach 60 residents living in your town.",
+          "prerequisiteIds": [
+            "winter_q.frosty_lane"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 60
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 350
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "winter_q.holiday_tree",
+          "packId": "pack.quest_winter_wonderland",
+          "title": "Holiday Centerpiece",
+          "description": "Place a Holiday Tree Plaza (Winter Snow & Holiday pack from Store).",
+          "prerequisiteIds": [
+            "winter_q.cozy_village"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ws_holiday_tree",
+              "label": "Holiday Tree Plaza",
+              "target": 1,
+              "storePackId": "pack.theme_winter_snow",
+              "storePackLabel": "Winter Snow & Holiday"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 600
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "winter_q.skating_night",
+          "packId": "pack.quest_winter_wonderland",
+          "title": "Skate Night",
+          "description": "Place an Outdoor Skating Rink (Winter Snow & Holiday pack from Store).",
+          "prerequisiteIds": [
+            "winter_q.holiday_tree"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ws_skating_rink",
+              "label": "Outdoor Skating Rink",
+              "target": 1,
+              "storePackId": "pack.theme_winter_snow",
+              "storePackLabel": "Winter Snow & Holiday"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 800
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "winter_q.ice_castle",
+          "packId": "pack.quest_winter_wonderland",
+          "title": "Crystal Crown",
+          "description": "Build the Ice Castle Park (Winter Snow & Holiday pack from Store).",
+          "prerequisiteIds": [
+            "winter_q.skating_night"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ws_ice_castle",
+              "label": "Ice Castle Park",
+              "target": 1,
+              "storePackId": "pack.theme_winter_snow",
+              "storePackLabel": "Winter Snow & Holiday"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 1800
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "l7JDJARR+MPWSfg/SD5nue4Y/PhyCGA62la2jUf4CUaNL7CIw87ogC39QlpLotr9GnDPFJz+hxcOEkOWXLQDCA=="
+}

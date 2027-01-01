@@ -1,0 +1,126 @@
+{
+  "packId": "pack.quest_sf_tour",
+  "version": "1.0.0",
+  "title": "Golden Gate Tour",
+  "description": "Build bay streets, bridges, and hillside homes, then finish with the Transamerica Pyramid and Golden Gate Bridge.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_sf_tour",
+      "title": "Golden Gate Tour",
+      "description": "Build bay streets, bridges, and hillside homes, then finish with the Transamerica Pyramid and Golden Gate Bridge.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 6,
+      "quests": [
+        {
+          "id": "sf_tour.bay_streets",
+          "packId": "pack.quest_sf_tour",
+          "title": "Bay Streets",
+          "description": "Lay down 20 road tiles to start your bay city.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 1,
+              "target": 20
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "sf_tour.strait_crossing",
+          "packId": "pack.quest_sf_tour",
+          "title": "Strait Crossing",
+          "description": "Build 6 bridge tiles across open water.",
+          "prerequisiteIds": [
+            "sf_tour.bay_streets"
+          ],
+          "conditions": [
+            {
+              "type": "min_bridge_tiles",
+              "target": 6
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "sf_tour.hillside_homes",
+          "packId": "pack.quest_sf_tour",
+          "title": "Hillside Homes",
+          "description": "Zone 18 Residential tiles for your growing bay neighborhoods.",
+          "prerequisiteIds": [
+            "sf_tour.strait_crossing"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 2,
+              "target": 18
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "sf_tour.iconic_tower",
+          "packId": "pack.quest_sf_tour",
+          "title": "Iconic Pyramid",
+          "description": "Place the Transamerica Pyramid (San Francisco Landmarks pack from Store).",
+          "prerequisiteIds": [
+            "sf_tour.hillside_homes"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.sf_transamerica",
+              "label": "Transamerica Pyramid",
+              "target": 1,
+              "storePackId": "pack.sf_landmarks",
+              "storePackLabel": "SF Landmarks"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "sf_tour.golden_span",
+          "packId": "pack.quest_sf_tour",
+          "title": "Golden Span",
+          "description": "Build the Golden Gate Bridge (San Francisco Landmarks pack from Store).",
+          "prerequisiteIds": [
+            "sf_tour.iconic_tower"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.sf_golden_gate",
+              "label": "Golden Gate Bridge",
+              "target": 1,
+              "storePackId": "pack.sf_landmarks",
+              "storePackLabel": "SF Landmarks"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2000
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "g3vLO0cAGdaQpOEnFIC9X4PFose38epfg4U+TYbqf3BeePPCm89SPbCIXP4dmPICZvSMBTva/jWH9hZFZENDBQ=="
+}

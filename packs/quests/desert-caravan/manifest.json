@@ -1,0 +1,130 @@
+{
+  "packId": "pack.quest_desert_caravan",
+  "version": "1.0.0",
+  "title": "Oasis Caravan Route",
+  "description": "Free desert quest chain! Lay sandstone walkways and shops, then complete it with Desert Oasis & Bazaar.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_desert_caravan",
+      "title": "Oasis Caravan Route",
+      "description": "Free desert quest chain! Lay sandstone walkways and shops, then complete it with Desert Oasis & Bazaar.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 17,
+      "quests": [
+        {
+          "id": "desert_q.sand_trail",
+          "packId": "pack.quest_desert_caravan",
+          "title": "Sunlit Walkway",
+          "description": "Lay 8 pedestrian Stone Path tiles.",
+          "conditions": [
+            {
+              "type": "min_stone_path_tiles",
+              "target": 8
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "desert_q.market_row",
+          "packId": "pack.quest_desert_caravan",
+          "title": "Market Row",
+          "description": "Zone 10 Commercial tiles for visiting merchants.",
+          "prerequisiteIds": [
+            "desert_q.sand_trail"
+          ],
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 3,
+              "target": 10
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 350
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "desert_q.caravan_tent",
+          "packId": "pack.quest_desert_caravan",
+          "title": "Caravan Camp",
+          "description": "Place a Caravan Tent (Desert Oasis & Bazaar pack from Store).",
+          "prerequisiteIds": [
+            "desert_q.market_row"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.do_tent",
+              "label": "Caravan Tent",
+              "target": 1,
+              "storePackId": "pack.theme_desert_oasis",
+              "storePackLabel": "Desert Oasis & Bazaar"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 500
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "desert_q.oasis_pool",
+          "packId": "pack.quest_desert_caravan",
+          "title": "Turquoise Rest",
+          "description": "Place an Oasis Palm Pool (Desert Oasis & Bazaar pack from Store).",
+          "prerequisiteIds": [
+            "desert_q.caravan_tent"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.do_oasis_pool",
+              "label": "Oasis Palm Pool",
+              "target": 1,
+              "storePackId": "pack.theme_desert_oasis",
+              "storePackLabel": "Desert Oasis & Bazaar"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 800
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "desert_q.grand_bazaar",
+          "packId": "pack.quest_desert_caravan",
+          "title": "Grand Bazaar",
+          "description": "Build the Grand Bazaar (Desert Oasis & Bazaar pack from Store).",
+          "prerequisiteIds": [
+            "desert_q.oasis_pool"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.do_bazaar",
+              "label": "Grand Bazaar",
+              "target": 1,
+              "storePackId": "pack.theme_desert_oasis",
+              "storePackLabel": "Desert Oasis & Bazaar"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 1800
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "vfmkLzeLOItgDQGAQ1yyyCK17hkd+E8mEHP4Ik4MOgrrk3fxmpRdArEMu3hf91ztjM317z2fbYSgCt31oI6pCw=="
+}

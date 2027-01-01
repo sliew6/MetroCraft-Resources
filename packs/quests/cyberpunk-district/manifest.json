@@ -1,0 +1,130 @@
+{
+  "packId": "pack.quest_cyberpunk_district",
+  "version": "1.0.0",
+  "title": "Neon District",
+  "description": "Free futuristic quest chain! Grow a bright downtown, then finish with the Cyberpunk Neon Rain theme pack.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_cyberpunk_district",
+      "title": "Neon District",
+      "description": "Free futuristic quest chain! Grow a bright downtown, then finish with the Cyberpunk Neon Rain theme pack.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 16,
+      "quests": [
+        {
+          "id": "cyber_q.bright_strip",
+          "packId": "pack.quest_cyberpunk_district",
+          "title": "Bright Strip",
+          "description": "Zone 12 Commercial tiles to light up your skyline.",
+          "conditions": [
+            {
+              "type": "min_tile_count",
+              "surface": 3,
+              "target": 12
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "cyber_q.night_crowd",
+          "packId": "pack.quest_cyberpunk_district",
+          "title": "Night Crowd",
+          "description": "Reach 120 residents living in your city.",
+          "prerequisiteIds": [
+            "cyber_q.bright_strip"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 120
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 500
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "cyber_q.ramen_glow",
+          "packId": "pack.quest_cyberpunk_district",
+          "title": "Midnight Noodles",
+          "description": "Place a Neon Ramen Alley (Cyberpunk Neon Rain pack from Store).",
+          "prerequisiteIds": [
+            "cyber_q.night_crowd"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.cp_neon_ramen",
+              "label": "Neon Ramen Alley",
+              "target": 1,
+              "storePackId": "pack.theme_cyberpunk",
+              "storePackLabel": "Cyberpunk Neon Rain"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 700
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "cyber_q.vr_dome",
+          "packId": "pack.quest_cyberpunk_district",
+          "title": "Arcade Night",
+          "description": "Place a VR Arcade Dome (Cyberpunk Neon Rain pack from Store).",
+          "prerequisiteIds": [
+            "cyber_q.ramen_glow"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.cp_vr_dome",
+              "label": "VR Arcade Dome",
+              "target": 1,
+              "storePackId": "pack.theme_cyberpunk",
+              "storePackLabel": "Cyberpunk Neon Rain"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 1000
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "cyber_q.holo_tower",
+          "packId": "pack.quest_cyberpunk_district",
+          "title": "Holo Skyline",
+          "description": "Build the Hologram Tower (Cyberpunk Neon Rain pack from Store).",
+          "prerequisiteIds": [
+            "cyber_q.vr_dome"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.cp_holo_tower",
+              "label": "Hologram Tower",
+              "target": 1,
+              "storePackId": "pack.theme_cyberpunk",
+              "storePackLabel": "Cyberpunk Neon Rain"
+            }
+          ],
+          "reward": {
+            "stars": 4,
+            "cash": 2200
+          },
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "signature": "MFYisXDZDI/qAVvuQH0BpYjo+ClhaVWGD85Aa0Z8nuLeSRJ+oLLLmXgawo864FTPApiOqBUwNRifmmiKw40cCQ=="
+}
