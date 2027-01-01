@@ -27,7 +27,7 @@ All packs are verified in the browser with **Ed25519 signatures** and **SHA-256 
 | **First Steps** (`pack.starter_core`) | Quest Pack | Free | 8 starter quests covering roads, power, bridges, and green blocks. Unlocks **Flower Meadow** (`F`) & **Town Clocktower** (`K`). |
 | **Mayor's Desk** (`pack.mayor_essentials`) | Quest Pack | Free | 5-step sequential chain ending with *Tax Cut Boom*. Unlocks **Wind Plaza** (`J`) & **Grand Fountain** (`G`, `2×2`). |
 | **Skyline Foundations** (`pack.master_foundations`) | Quest Pack | Free | 6-step Full-mode mastery chain for pressurized water, land value, and clean L3 towers. Unlocks **Solar Power Station** (`H`, `2×2`) & **Botanical Dome** (`N`, `2×2`). |
-| **Harbor Lighthouse** (`pack.harbor_lighthouse`) | Landmark | **Free Gift** ~~10 cr~~ | Isometric coastal beacon with an animated rotating light beam (`I`, `+22` Land Value, `-6` smog). |
+| **Harbor Lighthouse** (`pack.harbor_lighthouse`) | Landmark | **Free Gift** ~~10 cr~~ | Coastal beacon with an animated rotating light beam (`I`, `+22` Land Value, `-6` smog). |
 
 Each quest pack bundles its own modifiable reward building PNG sprites right inside its folder—when a quest pack is downloaded, its artwork is downloaded, SHA-256 verified, and cached alongside the quests.
 

@@ -16,15 +16,16 @@ Welcome to **MetroCraft**, an isometric city-building game for desktop browsers,
 8. [Budget, Taxes & Bankruptcy](#8-budget-taxes--bankruptcy)
 9. [Quests, Reward Buildings & Festivals](#9-quests-reward-buildings--festivals)
 10. [Store & Packs](#10-store--packs)
-11. [Saving, Auto-Resume & Offline Play](#11-saving-auto-resume--offline-play)
-12. [City Planning Tips](#12-city-planning-tips)
-13. [Troubleshooting](#13-troubleshooting)
+11. [Sharing & Multiplayer (Postcard Tours, Relay & Challenges)](#11-sharing--multiplayer-postcard-tours-relay--challenges)
+12. [Saving, Auto-Resume & Offline Play](#12-saving-auto-resume--offline-play)
+13. [City Planning Tips](#13-city-planning-tips)
+14. [Troubleshooting](#14-troubleshooting)
 
 ---
 
 ## 1. Quick Start
 
-A new city starts on a **`128 × 128`** map in **Jan 2026** (with **`$25,000`** when finite funds are enabled).
+A new city starts on a **`128 × 128`** map in **Jan 2026** (with **`$25,000`** when finite funds are enabled). On your very first visit, **Welcome — Name Your City** opens automatically with a random suggested name (click **Random** to shuffle, or type your own) and lets you pick your starting mode and terrain.
 
 1. **Place power** *(Standard & Full modes)*: Pick **Wind Turbine** (`5`, `$600`, `+60 MW`) for a clean, affordable start, or **Coal Plant** (`4`, `$3,000`, `+600 MW`) for larger towns.
 2. **Lay roads**: Pick **Road** (`R`, `$20/tile`) and drag L-shaped streets. Drag straight across water to build a **Bridge**.
@@ -51,7 +52,7 @@ Every toolbar button uses a clean **icon with an instant hover tooltip** showing
   - **Date** *(month & year)*
   - **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y` — last 20 build/bulldoze actions)
   - **Play / Pause & Speed** (`1×`, `2×`, `3×`)
-  - **Budget**, **Mode**, **Store & Packs**, **Save / Load**, **Center Camera**, **Fullscreen** *(when supported)*, and **New Map**
+  - **Budget**, **Mode**, **Store & Packs**, **Time-Lapse**, **Social** *(globe icon)*, **Save / Load**, **Center Camera**, **Fullscreen** *(when supported)*, and **New Map**
 
 ### Left Tool Dock
 Tools are grouped by **Tools**, **Roads**, **Power**, **Water**, **Nature**, and **Zones**. Groups for disabled features hide automatically.
@@ -285,18 +286,55 @@ Open **Store & Packs** from the shopping-bag icon in the top bar (or **City Ques
 
 ---
 
-## 11. Saving, Auto-Resume & Offline Play
+## 11. Sharing & Multiplayer (Postcard Tours, Relay & Challenges)
+
+Click the **globe icon (`Social`)** in the top bar to share cities and play together—designed to be **cozy, invite-only, and kid-safe**:
+- **Curated Safe Titles:** Everyone automatically receives a friendly generated title (such as *Harbor Builder #18*)—no emails, passwords, accounts, or open chat required.
+- **Grown-Up Check (Starter Mode):** Creating a public share link or joining a friend's invite code asks a quick math check when **Starter** mode is active.
+
+### A. Ride-Along Postcard Tours
+Share a read-only link so friends can visit your city and ride through your streets:
+1. Open **Social → Postcard**, pick a title, and choose whether visitors start in **3D Dash Cam** and/or **Night View**.
+2. Click **Create Share Link** and copy or share the link (`https://metrocraft.pages.dev/?tour=...`).
+3. Anyone opening the link enters **Read-Only Visit** mode:
+   - Their own city is automatically saved and restored when they click **Return to My City**.
+   - Visiting cannot alter your city, and custom free-text shop names are hidden for safety.
+   - Visitors can react using **5 preset stickers** (🏡 Cozy · 🧠 Genius Grid · 🌳 Love the Parks · 🌉 Great Bridge · 🌙 Night Vibes — once per sticker per player).
+4. Postcard links stay active for **90 days**, and you can remove your own links anytime under **My Postcards → Delete**.
+
+### B. Pass-the-Baton City Relay *(Build One City Together)*
+Take turns growing a single shared city with `2–6` friends, family members, or classmates—combining your history into one **Time-Lapse Replay**!
+- **Online Relay (Invite Code):**
+  1. Open **Social → Relay**, pick turn length (`6`, `12`, or `24` months) and max players (`2–6`), and click **Create Relay**.
+  2. Share the **`MC-XXXX-XXXX`** invite code. Friends paste it into **Join Code** to take a turn slot.
+  3. On your turn, click **Load Turn**, build your section, then open **Social → Relay → Submit & Pass Baton**.
+  4. The host can click **Skip** if a player is away. Only the active player can commit the next turn so edits never overwrite each other.
+- **Offline City File Relay (No Server Needed):**
+  - Click **Pass Baton (City File)** in **Social → Relay** (or **Pass Baton** inside **Save / Load**) to download a turn-stamped **City File** (`metrocraft-<city>-turn-<N>-<date>`).
+  - Send it by email, AirDrop, or USB. Your friend uses **Import City File** and sees whose turn just finished.
+- **Missing Pack Landmarks:** If a shared or relayed city contains a landmark from a content pack you haven't installed yet, it appears safely as a gray **`?` crate** and stays intact when you pass the baton back—it never disappears or crashes.
+
+### C. Weekly Same-Seed City Challenge
+Every week, everyone gets the exact same map seed and terrain preset:
+1. Open **Social → Challenge** to see this week's challenge and rules.
+2. Click **Start Challenge City** to launch a matching map.
+3. Once you reach the target month (**Month 24**), click **Submit Result** to compare your **Population**, **Smog**, and **Town Pride (★)** against the community median and see your percentile—numbers and safe titles only.
+
+---
+
+## 12. Saving, Auto-Resume & Offline Play
 
 Open **Save / Load** in the top bar (or press **`Ctrl+S` / `Cmd+S`**):
 - **Auto-Resume:** Opening or refreshing MetroCraft automatically resumes your newest saved city.
 - **Auto-Save:** Runs every **3 game months** by default (configurable: Disabled / 1 / 3 / 6 months).
 - **Manual Slots:** Up to **10 named slots** stored locally in your browser.
-- **Export / Import JSON:** Back up cities to `.json` files and safely import them on another device.
+- **Export / Import City File:** Back up cities to local City Files and safely import them on another device.
+- **Pass Baton:** Save a turn-stamped City File to send to a friend for an offline Relay.
 - **Offline Play:** After your first visit on a live build, MetroCraft caches the app, 3D Dash Cam, and shipped packs. Once you see **`"Ready for offline play!"`**, you can play offline. When a new release is available, you'll see **`"Update ready — reload for the latest version."`**.
 
 ---
 
-## 12. City Planning Tips
+## 13. City Planning Tips
 
 - **Separate smog from homes:** Keep **Coal Plants** and heavy **Industry** `8+` tiles from **Residential** zones, using **Commercial** shops and off-road **Parks** as buffers.
 - **Put Water Pumps on shorelines:** Shoreline pumps give **`+400`** water vs. **`+120`** inland (`3.3×` output).
@@ -307,7 +345,7 @@ Open **Save / Load** in the top bar (or press **`Ctrl+S` / `Cmd+S`**):
 
 ---
 
-## 13. Troubleshooting
+## 14. Troubleshooting
 
 | Issue | What to Check |
 | --- | --- |
@@ -315,7 +353,11 @@ Open **Save / Load** in the top bar (or press **`Ctrl+S` / `Cmd+S`**):
 | Power stops across a road or park | Bare roads and parks don't conduct electricity—drag a **Power Line (`E`)** across them. |
 | Can't place a Coal Plant or Water Pump | Coal Plants need clear `3×3` grass (`$3,000`); Water Pumps need clear `2×2` grass (`$800`). |
 | Quest reward building missing from Tool Dock | Check **City Quests (`★`)**. Rewards unlock **per city** and save with that city. |
+| Gray `?` crate in a visited or relayed city | That landmark comes from a content pack you haven't installed yet. It stays preserved safely until the pack is installed. |
+| Can't edit a friend's Postcard Tour link | Postcard Tours are intentionally **Read-Only**—click **Return to My City** to resume building your own city. |
+| Relay says it isn't your turn or out of date | Tap **Refresh** in **Social → Relay** to check who holds the baton or load the newest turn. |
+| Weekly Challenge Submit button is disabled | Start the matching weekly seed first and play until **Month 24**. |
 | Pack install fails over `http://` | Signature verification requires `https://` or `http://localhost`. |
 | Stuck in a build tool | Press **`Esc`** or **`Q`** to return to **Inspect**. |
 | `"Renderer Unavailable"` | Enable WebGL / hardware acceleration in your browser settings. |
-| Save slots unavailable | Private/restricted browsing may disable IndexedDB—use **Export JSON / Import JSON**. |
+| Save slots unavailable | Private/restricted browsing may disable IndexedDB—use **Export City File / Import City File**. |
