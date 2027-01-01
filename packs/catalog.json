@@ -167,6 +167,17 @@
       "previewUrl": "themes/desert-oasis/thumbnail.png"
     },
     {
+      "packId": "pack.theme_tropical",
+      "title": "Tropical Pack",
+      "description": "Sunlit island paradise: turquoise lagoon water, palm & hibiscus groves, wooden boardwalk paths, pastel coastal R/C buildings (day & night), plus Overwater Bungalow, Surf Shack, Waterfall Garden, Hibiscus Pavilion & Night Market Stall.",
+      "category": "themes",
+      "version": "1.0.0",
+      "creditCost": 150,
+      "isGift": false,
+      "encryptedUrl": "themes/tropical-pack/pack.enc",
+      "previewUrl": "themes/tropical-pack/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
