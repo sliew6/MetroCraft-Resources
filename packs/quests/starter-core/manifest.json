@@ -55,6 +55,9 @@
           "packId": "pack.starter_core",
           "title": "Welcome Home",
           "description": "Zone 12 Residential tiles for your first neighbors.",
+          "prerequisiteIds": [
+            "core.first_street"
+          ],
           "conditions": [
             {
               "type": "min_tile_count",
@@ -71,6 +74,9 @@
           "packId": "pack.starter_core",
           "title": "Open for Business",
           "description": "Zone 6 Commercial and 6 Industrial tiles.",
+          "prerequisiteIds": [
+            "core.welcome_home"
+          ],
           "conditions": [
             {
               "type": "min_tile_count",
@@ -92,6 +98,9 @@
           "packId": "pack.starter_core",
           "title": "First Growth",
           "description": "Grow your town to 25 residents.",
+          "prerequisiteIds": [
+            "core.open_business"
+          ],
           "conditions": [
             {
               "type": "min_population",
@@ -107,6 +116,9 @@
           "packId": "pack.starter_core",
           "title": "Green Block",
           "description": "Place 4 Tree Groves, Pocket Parks, or a Pond Garden.",
+          "prerequisiteIds": [
+            "core.first_growth"
+          ],
           "conditions": [
             {
               "type": "min_nature_tiles",
@@ -124,6 +136,9 @@
           "packId": "pack.starter_core",
           "title": "Bridge Builder",
           "description": "Build a road bridge across water (at least 3 tiles).",
+          "prerequisiteIds": [
+            "core.green_block"
+          ],
           "conditions": [
             {
               "type": "min_bridge_tiles",
@@ -139,6 +154,9 @@
           "packId": "pack.starter_core",
           "title": "Take a Ride",
           "description": "Click a vehicle (or Follow Car) to ride along your streets.",
+          "prerequisiteIds": [
+            "core.bridge_builder"
+          ],
           "conditions": [
             {
               "type": "event_flag",
@@ -157,6 +175,9 @@
           "packId": "pack.starter_core",
           "title": "Growing Town",
           "description": "Reach 100 residents living in your city.",
+          "prerequisiteIds": [
+            "core.take_a_ride"
+          ],
           "conditions": [
             {
               "type": "min_population",
@@ -170,5 +191,5 @@
       ]
     }
   ],
-  "signature": "G1ndbsDlPwZCbVbawCNmv4wt3r0b9zVcT4qFIAoAxuEMrKOKt99FwVjSiPHxywJ8ywjZZF3S6yiogLXCI41JAw=="
+  "signature": "MNhb1aX4XLeIIvTEExwD7KreHQjlwfgrdv3mkUhlbJbuuCHu+1ai+vDJcLHm4cPgDxbPsChJ/rji6ltBg/BUBA=="
 }
