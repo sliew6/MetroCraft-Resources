@@ -112,6 +112,17 @@
       "previewUrl": "landmarks/cozy-garden/thumbnail.png"
     },
     {
+      "packId": "pack.tokyo_landmarks",
+      "title": "Tokyo Bay Landmarks",
+      "description": "6 iconic Tokyo Bay landmarks: Rainbow Bridge (7×1 drivable span), Tokyo Tower, Tokyo Skytree, Senso-ji Pagoda, Fuji TV Building & Waterfront Torii Gate.",
+      "category": "buildings",
+      "version": "1.0.0",
+      "creditCost": 80,
+      "isGift": false,
+      "encryptedUrl": "landmarks/tokyo-landmarks/pack.enc",
+      "previewUrl": "landmarks/tokyo-landmarks/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
