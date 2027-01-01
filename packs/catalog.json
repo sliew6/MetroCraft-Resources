@@ -134,6 +134,17 @@
       "previewUrl": "themes/winter-snow/thumbnail.png"
     },
     {
+      "packId": "pack.theme_kyoto",
+      "title": "Kyoto Heritage (Sakura Spring)",
+      "description": "Full Kyoto theme: drifting sakura petals, moss terrain, jade water, mossy pedestrian stone paths, blossom/maple groves, stone-lantern parks, koi pond, machiya & teahouse R/C buildings (day & night), plus Golden Pavilion, Bamboo Grove, Tea House & Torii Walkway.",
+      "category": "themes",
+      "version": "1.1.0",
+      "creditCost": 150,
+      "isGift": false,
+      "encryptedUrl": "themes/kyoto-heritage/pack.enc",
+      "previewUrl": "themes/kyoto-heritage/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",
