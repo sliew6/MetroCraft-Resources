@@ -1,0 +1,129 @@
+{
+  "packId": "pack.quest_harbor_master",
+  "version": "1.0.0",
+  "title": "Harbor Master",
+  "description": "Free maritime quest chain! Lay boardwalk paths, then complete with Coastal Harbor & Beach.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_harbor_master",
+      "title": "Harbor Master",
+      "description": "Free maritime quest chain! Lay boardwalk paths, then complete with Coastal Harbor & Beach.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 20,
+      "quests": [
+        {
+          "id": "ch_q.boardwalk",
+          "packId": "pack.quest_harbor_master",
+          "title": "Boardwalk Stroll",
+          "description": "Lay 8 pedestrian Stone Path tiles along your coast.",
+          "conditions": [
+            {
+              "type": "min_stone_path_tiles",
+              "target": 8
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch_q.seaside_town",
+          "packId": "pack.quest_harbor_master",
+          "title": "Seaside Town",
+          "description": "Reach 90 residents in your harbor city.",
+          "prerequisiteIds": [
+            "ch_q.boardwalk"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 90
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch_q.marina",
+          "packId": "pack.quest_harbor_master",
+          "title": "Yacht Marina",
+          "description": "Build a Marina (Coastal Harbor & Beach pack).",
+          "prerequisiteIds": [
+            "ch_q.seaside_town"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ch_marina",
+              "label": "Marina",
+              "target": 1,
+              "storePackId": "pack.theme_coastal_harbor",
+              "storePackLabel": "Coastal Harbor & Beach"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 700
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch_q.aquarium",
+          "packId": "pack.quest_harbor_master",
+          "title": "Maritime Aquarium",
+          "description": "Build the 2×2 Maritime Aquarium (Coastal Harbor & Beach pack).",
+          "prerequisiteIds": [
+            "ch_q.marina"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "ch_aquarium",
+              "label": "Maritime Aquarium",
+              "target": 1,
+              "storePackId": "pack.theme_coastal_harbor",
+              "storePackLabel": "Coastal Harbor & Beach"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 900
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch_q.ship_docks",
+          "packId": "pack.quest_harbor_master",
+          "title": "Port Authority",
+          "description": "Build the 3×3 Ship Docks cargo port (Coastal Harbor & Beach pack).",
+          "prerequisiteIds": [
+            "ch_q.aquarium"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "pack.ch_ship_docks",
+              "label": "Ship Docks",
+              "target": 1,
+              "storePackId": "pack.theme_coastal_harbor",
+              "storePackLabel": "Coastal Harbor & Beach"
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1400
+          },
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ],
+  "signature": "2SuPrzHetkwxguW/34EIqNRTRLEy+CC6T1BtLAQQka20zCIJqE2sS+b7WpIjRXJMGflrW3lZI+eNNMmQ4739AQ=="
+}

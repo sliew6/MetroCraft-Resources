@@ -354,6 +354,28 @@
       "previewUrl": "themes/venetian-lagoon/thumbnail.png"
     },
     {
+      "packId": "pack.theme_coastal_harbor",
+      "title": "Coastal Harbor & Beach",
+      "description": "Maritime & seaside theme: sandy coastal terrain, sapphire ocean, timber boardwalks, beach cottages & fish markets (day & night), bundled Marina (2×2) & Ship Docks (3×3), plus Lifeguard Tower, Breakwater Pier, Maritime Aquarium, Dry Dock Crane, Beach Cove & Sea-Plane Dock.",
+      "category": "themes",
+      "version": "1.0.0",
+      "creditCost": 180,
+      "isGift": false,
+      "encryptedUrl": "themes/coastal-harbor/pack.enc",
+      "previewUrl": "themes/coastal-harbor/thumbnail.png"
+    },
+    {
+      "packId": "pack.quest_harbor_master",
+      "title": "Harbor Master",
+      "description": "Free maritime quest chain! Lay boardwalk paths, then complete with Coastal Harbor & Beach.",
+      "category": "quests",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "quests/harbor-master/manifest.json",
+      "previewUrl": "themes/coastal-harbor/thumbnail.png"
+    },
+    {
       "packId": "pack.quest_venetian_regatta",
       "title": "Venetian Regatta",
       "description": "Free canal city quest chain! Lay marble Stone Paths, then finish with the Venetian Lagoon theme pack.",
