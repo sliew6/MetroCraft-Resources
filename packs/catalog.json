@@ -345,9 +345,9 @@
     {
       "packId": "pack.theme_coastal_harbor",
       "title": "Coastal Harbor & Beach",
-      "description": "Maritime & seaside theme: sandy coastal terrain, sapphire ocean, timber boardwalks, beach cottages & fish markets (day & night), bundled 3×3 Breakwater Marina & Ship Docks (3×3), plus Lifeguard Tower, Breakwater Pier, Maritime Aquarium, Dry Dock Crane, Beach Cove & Sea-Plane Dock.",
+      "description": "Maritime & seaside theme: sandy coastal terrain, sapphire ocean, timber boardwalks, beach cottages & fish markets (day & night), bundled 3×3 Breakwater Marina & Ship Docks (3×3), plus Sandy Beach, Lifeguard Tower, Maritime Aquarium, Dry Dock Crane, Beach Cove & Sea-Plane Dock.",
       "category": "themes",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "creditCost": 180,
       "isGift": false,
       "encryptedUrl": "themes/coastal-harbor/pack.enc",
