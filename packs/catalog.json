@@ -874,7 +874,7 @@
       "title": "Venice Lagoon",
       "description": "Iconic Grand Canal S-curve, Giudecca islands, San Giorgio Maggiore, and Murano. Mapzen Terrain Tiles (USGS / NOAA).",
       "category": "maps",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "creditCost": 0,
       "isGift": false,
       "manifestUrl": "maps/venice/manifest.json",
