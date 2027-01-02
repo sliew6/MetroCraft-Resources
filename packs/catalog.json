@@ -285,7 +285,72 @@
       "creditCost": 120,
       "isGift": false,
       "encryptedUrl": "themes/winter-snow/pack.enc",
-      "previewUrl": "themes/winter-snow/thumbnail.png"
+      "previewUrl": "themes/winter-snow/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "ws_holiday_tree",
+          "label": "Holiday Tree Plaza",
+          "size": "2x2",
+          "cost": 450,
+          "color": "#16a34a"
+        },
+        {
+          "id": "ws_snowman_park",
+          "label": "Snowman Park",
+          "size": "1x1",
+          "cost": 140,
+          "color": "#e0f2fe"
+        },
+        {
+          "id": "ws_skating_rink",
+          "label": "Outdoor Skating Rink",
+          "size": "2x2",
+          "cost": 520,
+          "color": "#7dd3fc"
+        },
+        {
+          "id": "ws_sled_park",
+          "label": "Sledding Hill Park",
+          "size": "2x2",
+          "cost": 380,
+          "color": "#f8fafc"
+        },
+        {
+          "id": "ws_log_cabin",
+          "label": "Cozy Log Cabin",
+          "size": "1x1",
+          "cost": 220,
+          "color": "#8b5a2b"
+        },
+        {
+          "id": "ws_holiday_market",
+          "label": "Holiday Market",
+          "size": "2x2",
+          "cost": 560,
+          "color": "#dc2626"
+        },
+        {
+          "id": "ws_reindeer_plaza",
+          "label": "Reindeer & Sleigh",
+          "size": "1x1",
+          "cost": 240,
+          "color": "#f59e0b"
+        },
+        {
+          "id": "ws_alpine_lodge",
+          "label": "Alpine Lodge",
+          "size": "2x2",
+          "cost": 780,
+          "color": "#7c4f2b"
+        },
+        {
+          "id": "ws_ice_castle",
+          "label": "Ice Castle Park",
+          "size": "2x2",
+          "cost": 920,
+          "color": "#38bdf8"
+        }
+      ]
     },
     {
       "packId": "pack.theme_kyoto",
@@ -296,7 +361,44 @@
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/kyoto-heritage/pack.enc",
-      "previewUrl": "themes/kyoto-heritage/thumbnail.png"
+      "previewUrl": "themes/kyoto-heritage/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "ky_golden_pavilion",
+          "label": "Golden Pavilion",
+          "size": "2x2",
+          "cost": 950,
+          "color": "#eab308"
+        },
+        {
+          "id": "ky_bamboo_grove",
+          "label": "Bamboo Grove",
+          "size": "1x1",
+          "cost": 120,
+          "color": "#22c55e"
+        },
+        {
+          "id": "ky_koi_pond",
+          "label": "Koi Bridge Pond",
+          "size": "2x2",
+          "cost": 420,
+          "color": "#2f829c"
+        },
+        {
+          "id": "ky_tea_house",
+          "label": "Tea House Garden",
+          "size": "1x1",
+          "cost": 240,
+          "color": "#f9a8d4"
+        },
+        {
+          "id": "ky_torii_path",
+          "label": "Torii Walkway",
+          "size": "1x1",
+          "cost": 160,
+          "color": "#dc2626"
+        }
+      ]
     },
     {
       "packId": "pack.theme_cyberpunk",
@@ -307,7 +409,37 @@
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/cyberpunk-neon/pack.enc",
-      "previewUrl": "themes/cyberpunk-neon/thumbnail.png"
+      "previewUrl": "themes/cyberpunk-neon/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "cp_holo_tower",
+          "label": "Hologram Tower",
+          "size": "2x2",
+          "cost": 1200,
+          "color": "#22d3ee"
+        },
+        {
+          "id": "cp_neon_ramen",
+          "label": "Neon Ramen",
+          "size": "1x1",
+          "cost": 240,
+          "color": "#f472b6"
+        },
+        {
+          "id": "cp_vr_dome",
+          "label": "VR Arcade Dome",
+          "size": "2x2",
+          "cost": 820,
+          "color": "#a855f7"
+        },
+        {
+          "id": "cp_cyber_gate",
+          "label": "Cyber Gate",
+          "size": "1x1",
+          "cost": 180,
+          "color": "#e879f9"
+        }
+      ]
     },
     {
       "packId": "pack.theme_desert_oasis",
@@ -318,7 +450,37 @@
       "creditCost": 140,
       "isGift": false,
       "encryptedUrl": "themes/desert-oasis/pack.enc",
-      "previewUrl": "themes/desert-oasis/thumbnail.png"
+      "previewUrl": "themes/desert-oasis/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "do_bazaar",
+          "label": "Grand Bazaar",
+          "size": "2x2",
+          "cost": 620,
+          "color": "#dc2626"
+        },
+        {
+          "id": "do_oasis_pool",
+          "label": "Oasis Pool",
+          "size": "2x2",
+          "cost": 460,
+          "color": "#0d9488"
+        },
+        {
+          "id": "do_windcatcher",
+          "label": "Windcatcher",
+          "size": "1x1",
+          "cost": 240,
+          "color": "#d97706"
+        },
+        {
+          "id": "do_tent",
+          "label": "Caravan Tent",
+          "size": "1x1",
+          "cost": 150,
+          "color": "#facc15"
+        }
+      ]
     },
     {
       "packId": "pack.theme_tropical",
@@ -329,7 +491,44 @@
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/tropical-pack/pack.enc",
-      "previewUrl": "themes/tropical-pack/thumbnail.png"
+      "previewUrl": "themes/tropical-pack/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "tr_bungalow",
+          "label": "Overwater Bungalow",
+          "size": "2x2",
+          "cost": 680,
+          "color": "#06b6d4"
+        },
+        {
+          "id": "tr_surf_shack",
+          "label": "Surf Shack",
+          "size": "1x1",
+          "cost": 220,
+          "color": "#f43f5e"
+        },
+        {
+          "id": "tr_waterfall",
+          "label": "Waterfall Garden",
+          "size": "2x2",
+          "cost": 620,
+          "color": "#22d3ee"
+        },
+        {
+          "id": "tr_pavilion",
+          "label": "Hibiscus Pavilion",
+          "size": "2x2",
+          "cost": 480,
+          "color": "#fb7185"
+        },
+        {
+          "id": "tr_market_stall",
+          "label": "Market Stall",
+          "size": "1x1",
+          "cost": 190,
+          "color": "#facc15"
+        }
+      ]
     },
     {
       "packId": "pack.theme_venetian",
@@ -340,7 +539,51 @@
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/venetian-lagoon/pack.enc",
-      "previewUrl": "themes/venetian-lagoon/thumbnail.png"
+      "previewUrl": "themes/venetian-lagoon/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "vn_campanile",
+          "label": "Campanile",
+          "size": "1x1",
+          "cost": 140,
+          "color": "#c86d51"
+        },
+        {
+          "id": "vn_gondola_pier",
+          "label": "Gondola Pier",
+          "size": "1x1",
+          "cost": 90,
+          "color": "#2a9d8f"
+        },
+        {
+          "id": "vn_basilica_dome",
+          "label": "Basilica Dome",
+          "size": "2x2",
+          "cost": 360,
+          "color": "#e9c46a"
+        },
+        {
+          "id": "vn_piazza_fountain",
+          "label": "Piazza Fountain",
+          "size": "1x1",
+          "cost": 75,
+          "color": "#ede0d4"
+        },
+        {
+          "id": "vn_rialto_bridge",
+          "label": "Rialto Bridge",
+          "size": "3x1",
+          "cost": 220,
+          "color": "#d9836a"
+        },
+        {
+          "id": "vn_canal_bridge",
+          "label": "Canal Bridge",
+          "size": "1x1",
+          "cost": 35,
+          "color": "#ede0d4"
+        }
+      ]
     },
     {
       "packId": "pack.theme_coastal_harbor",
@@ -351,7 +594,65 @@
       "creditCost": 180,
       "isGift": false,
       "encryptedUrl": "themes/coastal-harbor/pack.enc",
-      "previewUrl": "themes/coastal-harbor/thumbnail.png"
+      "previewUrl": "themes/coastal-harbor/thumbnail.png",
+      "previewItems": [
+        {
+          "id": "ch_marina",
+          "label": "Marina (3×3)",
+          "size": "3x3",
+          "cost": 920,
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "ch_ship_docks",
+          "label": "Ship Docks",
+          "size": "3x3",
+          "cost": 1400,
+          "color": "#c85a44"
+        },
+        {
+          "id": "ch_lifeguard_tower",
+          "label": "Lifeguard",
+          "size": "1x1",
+          "cost": 65,
+          "color": "#ef4444"
+        },
+        {
+          "id": "ch_sandy_beach",
+          "label": "Sandy Beach",
+          "size": "1x1",
+          "cost": 25,
+          "color": "#e9d5a1"
+        },
+        {
+          "id": "ch_aquarium",
+          "label": "Aquarium",
+          "size": "2x2",
+          "cost": 340,
+          "color": "#38bdf8"
+        },
+        {
+          "id": "ch_dry_dock",
+          "label": "Dry Dock",
+          "size": "2x2",
+          "cost": 290,
+          "color": "#f59e0b"
+        },
+        {
+          "id": "ch_beach_cove",
+          "label": "Beach Cove",
+          "size": "1x1",
+          "cost": 55,
+          "color": "#e9d5a1"
+        },
+        {
+          "id": "ch_seaplane_dock",
+          "label": "Sea-Plane",
+          "size": "1x1",
+          "cost": 130,
+          "color": "#facc15"
+        }
+      ]
     },
     {
       "packId": "pack.quest_harbor_master",
