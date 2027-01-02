@@ -233,17 +233,6 @@
       "previewUrl": "landmarks/marina/thumbnail.png"
     },
     {
-      "packId": "pack.ship_docks",
-      "title": "Ship Docks",
-      "description": "Heavy cargo port (3×3 water + shore, needs Power, Water & Road). Boosts Commercial & Industrial growth!",
-      "category": "buildings",
-      "version": "1.3.0",
-      "creditCost": 50,
-      "isGift": false,
-      "encryptedUrl": "landmarks/ship-docks/pack.enc",
-      "previewUrl": "landmarks/ship-docks/thumbnail.png"
-    },
-    {
       "packId": "pack.sf_landmarks",
       "title": "San Francisco Landmarks",
       "description": "6 iconic Bay Area landmarks: Golden Gate Bridge (10×1 drivable span), Transamerica Pyramid, Ferry Building, Palace of Fine Arts, Coit Tower & Painted Ladies.",
@@ -356,9 +345,9 @@
     {
       "packId": "pack.theme_coastal_harbor",
       "title": "Coastal Harbor & Beach",
-      "description": "Maritime & seaside theme: sandy coastal terrain, sapphire ocean, timber boardwalks, beach cottages & fish markets (day & night), bundled Marina (2×2) & Ship Docks (3×3), plus Lifeguard Tower, Breakwater Pier, Maritime Aquarium, Dry Dock Crane, Beach Cove & Sea-Plane Dock.",
+      "description": "Maritime & seaside theme: sandy coastal terrain, sapphire ocean, timber boardwalks, beach cottages & fish markets (day & night), bundled 3×3 Breakwater Marina & Ship Docks (3×3), plus Lifeguard Tower, Breakwater Pier, Maritime Aquarium, Dry Dock Crane, Beach Cove & Sea-Plane Dock.",
       "category": "themes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "creditCost": 180,
       "isGift": false,
       "encryptedUrl": "themes/coastal-harbor/pack.enc",
