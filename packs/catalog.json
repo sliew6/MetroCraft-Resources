@@ -281,8 +281,8 @@
       "title": "Winter Snow & Holiday",
       "description": "Seasonal theme with seamless snow terrain, icy water, frosted pines, drifting snowfall & 9 festive items: Holiday Tree, Snowman, Skating Rink, Sled Hill, Log Cabin, Holiday Market, Reindeer Plaza, Alpine Lodge & Ice Castle.",
       "category": "themes",
-      "version": "1.1.1",
-      "creditCost": 120,
+      "version": "1.2.0",
+      "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/winter-snow/pack.enc",
       "previewUrl": "themes/winter-snow/thumbnail.png",
@@ -337,13 +337,6 @@
           "color": "#f59e0b"
         },
         {
-          "id": "ws_alpine_lodge",
-          "label": "Alpine Lodge",
-          "size": "2x2",
-          "cost": 780,
-          "color": "#7c4f2b"
-        },
-        {
           "id": "ws_ice_castle",
           "label": "Ice Castle Park",
           "size": "2x2",
@@ -357,7 +350,7 @@
       "title": "Kyoto Heritage (Sakura Spring)",
       "description": "Full Kyoto theme: drifting sakura petals, moss terrain, jade water, mossy pedestrian stone paths, blossom/maple groves, stone-lantern parks, koi pond, machiya & teahouse R/C buildings (day & night), plus Golden Pavilion, Bamboo Grove, Tea House & Torii Walkway.",
       "category": "themes",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/kyoto-heritage/pack.enc",
@@ -397,6 +390,27 @@
           "size": "1x1",
           "cost": 160,
           "color": "#dc2626"
+        },
+        {
+          "id": "ky_bell_shrine",
+          "label": "Bell Shrine",
+          "size": "1x1",
+          "cost": 95,
+          "color": "#ef4444"
+        },
+        {
+          "id": "ky_zen_sand",
+          "label": "Zen Sand",
+          "size": "1x1",
+          "cost": 30,
+          "color": "#d6d3d1"
+        },
+        {
+          "id": "ky_lantern_court",
+          "label": "Lantern Court",
+          "size": "1x1",
+          "cost": 80,
+          "color": "#fde047"
         }
       ]
     },
@@ -405,7 +419,7 @@
       "title": "Cyberpunk Neon Rain",
       "description": "Neo-Tokyo makeover: cyan rain streaks, wet-slate terrain, neon harbor water, glowing cyber R/C towers (day & night), neon stone paths, plus Hologram Tower, Neon Ramen Alley, VR Arcade Dome & Cyber Gate.",
       "category": "themes",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/cyberpunk-neon/pack.enc",
@@ -438,6 +452,34 @@
           "size": "1x1",
           "cost": 180,
           "color": "#e879f9"
+        },
+        {
+          "id": "cp_capsule_hotel",
+          "label": "Capsule Hotel",
+          "size": "1x1",
+          "cost": 110,
+          "color": "#22d3ee"
+        },
+        {
+          "id": "cp_skybar",
+          "label": "Skybar",
+          "size": "1x1",
+          "cost": 125,
+          "color": "#f472b6"
+        },
+        {
+          "id": "cp_drone_pad",
+          "label": "Drone Pad",
+          "size": "1x1",
+          "cost": 120,
+          "color": "#38bdf8"
+        },
+        {
+          "id": "cp_holo_plaza",
+          "label": "Holo Plaza",
+          "size": "1x1",
+          "cost": 90,
+          "color": "#a855f7"
         }
       ]
     },
@@ -446,8 +488,8 @@
       "title": "Desert Oasis & Bazaar",
       "description": "Golden sand terrain, turquoise oasis water, date palm groves, sandstone stone paths, adobe & domed souk R/C buildings (day & night), plus Grand Bazaar, Oasis Palm Pool, Windcatcher Tower & Caravan Tent.",
       "category": "themes",
-      "version": "1.0.0",
-      "creditCost": 140,
+      "version": "1.1.0",
+      "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/desert-oasis/pack.enc",
       "previewUrl": "themes/desert-oasis/thumbnail.png",
@@ -479,6 +521,34 @@
           "size": "1x1",
           "cost": 150,
           "color": "#facc15"
+        },
+        {
+          "id": "do_minaret",
+          "label": "Minaret",
+          "size": "1x1",
+          "cost": 130,
+          "color": "#d97706"
+        },
+        {
+          "id": "do_dunes",
+          "label": "Sand Dunes",
+          "size": "1x1",
+          "cost": 25,
+          "color": "#e2c286"
+        },
+        {
+          "id": "do_spice_souk",
+          "label": "Spice Souk",
+          "size": "1x1",
+          "cost": 90,
+          "color": "#ea580c"
+        },
+        {
+          "id": "do_fountain",
+          "label": "Oasis Fountain",
+          "size": "1x1",
+          "cost": 85,
+          "color": "#0d9488"
         }
       ]
     },
@@ -487,7 +557,7 @@
       "title": "Tropical Pack",
       "description": "Sunlit island paradise: turquoise lagoon water, palm & hibiscus groves, wooden boardwalk paths, pastel coastal R/C buildings (day & night), plus Overwater Bungalow, Surf Shack, Waterfall Garden, Hibiscus Pavilion & Night Market Stall.",
       "category": "themes",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/tropical-pack/pack.enc",
@@ -527,6 +597,27 @@
           "size": "1x1",
           "cost": 190,
           "color": "#facc15"
+        },
+        {
+          "id": "tr_tiki_lighthouse",
+          "label": "Tiki Beacon",
+          "size": "1x1",
+          "cost": 110,
+          "color": "#facc15"
+        },
+        {
+          "id": "tr_coral_sand",
+          "label": "Coral Sand",
+          "size": "1x1",
+          "cost": 25,
+          "color": "#fef3c7"
+        },
+        {
+          "id": "tr_canoe_pier",
+          "label": "Canoe Pier",
+          "size": "1x1",
+          "cost": 85,
+          "color": "#06b6d4"
         }
       ]
     },
@@ -535,7 +626,7 @@
       "title": "Venetian Lagoon",
       "description": "Sunlit limestone courtyards, emerald-teal lagoon water, marble & brick alleyways, cypress & bougainvillea groves, arched canal footbridges, Venetian palazzi & cafés (day & night), plus Campanile Bell Tower, Gondola Pier, Basilica Dome, Piazza Fountain, Rialto Arch Bridge & Canal Footbridge.",
       "category": "themes",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/venetian-lagoon/pack.enc",
@@ -582,6 +673,20 @@
           "size": "1x1",
           "cost": 35,
           "color": "#ede0d4"
+        },
+        {
+          "id": "vn_cafe_terrace",
+          "label": "Café Terrace",
+          "size": "1x1",
+          "cost": 90,
+          "color": "#e11d48"
+        },
+        {
+          "id": "vn_carnival_stage",
+          "label": "Carnival Stage",
+          "size": "1x1",
+          "cost": 110,
+          "color": "#e9c46a"
         }
       ]
     },
@@ -590,8 +695,8 @@
       "title": "Coastal Harbor & Beach",
       "description": "Maritime & seaside theme: sandy coastal terrain, sapphire ocean, timber boardwalks, beach cottages & fish markets (day & night), bundled 3×3 Breakwater Marina & Ship Docks (3×3), plus Sandy Beach, Lifeguard Tower, Maritime Aquarium, Dry Dock Crane, Beach Cove & Sea-Plane Dock.",
       "category": "themes",
-      "version": "1.0.3",
-      "creditCost": 180,
+      "version": "1.0.4",
+      "creditCost": 150,
       "isGift": false,
       "encryptedUrl": "themes/coastal-harbor/pack.enc",
       "previewUrl": "themes/coastal-harbor/thumbnail.png",
