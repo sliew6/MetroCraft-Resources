@@ -343,6 +343,28 @@
       "previewUrl": "themes/tropical-pack/thumbnail.png"
     },
     {
+      "packId": "pack.theme_venetian",
+      "title": "Venetian Lagoon",
+      "description": "Sunlit limestone courtyards, emerald-teal lagoon water, marble & brick alleyways, cypress & bougainvillea groves, arched canal footbridges, Venetian palazzi & cafés (day & night), plus Campanile Bell Tower, Gondola Pier, Basilica Dome, Piazza Fountain & Rialto Arch Bridge.",
+      "category": "themes",
+      "version": "1.0.0",
+      "creditCost": 150,
+      "isGift": false,
+      "encryptedUrl": "themes/venetian-lagoon/pack.enc",
+      "previewUrl": "themes/venetian-lagoon/thumbnail.png"
+    },
+    {
+      "packId": "pack.quest_venetian_regatta",
+      "title": "Venetian Regatta",
+      "description": "Free canal city quest chain! Lay marble Stone Paths, then finish with the Venetian Lagoon theme pack.",
+      "category": "quests",
+      "version": "1.0.0",
+      "creditCost": 0,
+      "isGift": false,
+      "manifestUrl": "quests/venetian-regatta/manifest.json",
+      "previewUrl": "themes/venetian-lagoon/thumbnail.png"
+    },
+    {
       "packId": "pack.map.san_francisco",
       "title": "San Francisco Bay",
       "description": "Iconic Golden Gate peninsula, bayfront, and Oakland shoreline. Mapzen Terrain Tiles (USGS / NOAA).",

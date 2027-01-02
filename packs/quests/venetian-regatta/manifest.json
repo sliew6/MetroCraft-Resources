@@ -1,0 +1,129 @@
+{
+  "packId": "pack.quest_venetian_regatta",
+  "version": "1.0.0",
+  "title": "Venetian Regatta",
+  "description": "Free canal city quest chain! Lay marble Stone Paths, then finish with the Venetian Lagoon theme pack.",
+  "requiresEntitlement": "feature.city_quests",
+  "creditCost": 0,
+  "questPacks": [
+    {
+      "id": "pack.quest_venetian_regatta",
+      "title": "Venetian Regatta",
+      "description": "Free canal city quest chain! Lay marble Stone Paths, then finish with the Venetian Lagoon theme pack.",
+      "requiresEntitlement": "feature.city_quests",
+      "creditCost": 0,
+      "sortOrder": 19,
+      "quests": [
+        {
+          "id": "ven_q.calli",
+          "packId": "pack.quest_venetian_regatta",
+          "title": "Lagoon Calli",
+          "description": "Lay 8 pedestrian Stone Path tiles.",
+          "conditions": [
+            {
+              "type": "min_stone_path_tiles",
+              "target": 8
+            }
+          ],
+          "reward": {
+            "stars": 1
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "ven_q.harbor_town",
+          "packId": "pack.quest_venetian_regatta",
+          "title": "Canal Quarter",
+          "description": "Reach 90 residents living in your lagoon city.",
+          "prerequisiteIds": [
+            "ven_q.calli"
+          ],
+          "conditions": [
+            {
+              "type": "min_population",
+              "target": 90
+            }
+          ],
+          "reward": {
+            "stars": 1,
+            "cash": 400
+          },
+          "difficulty": "easy"
+        },
+        {
+          "id": "ven_q.gondola_pier",
+          "packId": "pack.quest_venetian_regatta",
+          "title": "Gondola Mooring",
+          "description": "Place a Gondola Pier along the waterfront (Venetian Lagoon pack).",
+          "prerequisiteIds": [
+            "ven_q.harbor_town"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "vn_gondola_pier",
+              "label": "Gondola Pier",
+              "target": 1,
+              "storePackId": "pack.theme_venetian",
+              "storePackLabel": "Venetian Lagoon"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 600
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "ven_q.campanile",
+          "packId": "pack.quest_venetian_regatta",
+          "title": "Bell Tower Skyline",
+          "description": "Build the Campanile Bell Tower (Venetian Lagoon pack).",
+          "prerequisiteIds": [
+            "ven_q.gondola_pier"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "vn_campanile",
+              "label": "Campanile Bell Tower",
+              "target": 1,
+              "storePackId": "pack.theme_venetian",
+              "storePackLabel": "Venetian Lagoon"
+            }
+          ],
+          "reward": {
+            "stars": 2,
+            "cash": 800
+          },
+          "difficulty": "medium"
+        },
+        {
+          "id": "ven_q.basilica",
+          "packId": "pack.quest_venetian_regatta",
+          "title": "Grand Piazza",
+          "description": "Place the 2×2 Basilica Dome centerpiece (Venetian Lagoon pack).",
+          "prerequisiteIds": [
+            "ven_q.campanile"
+          ],
+          "conditions": [
+            {
+              "type": "min_plugin_tile_count",
+              "tileKey": "vn_basilica_dome",
+              "label": "Basilica Dome",
+              "target": 1,
+              "storePackId": "pack.theme_venetian",
+              "storePackLabel": "Venetian Lagoon"
+            }
+          ],
+          "reward": {
+            "stars": 3,
+            "cash": 1200
+          },
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ],
+  "signature": "iWeO0HtiMp8Zay01vWT/lnPNjQGIWQd0KQQevpw3fhFGeEZxT7pSG4xGbqxwUdz95b0Nhfzy6DOupliJT82KAA=="
+}
